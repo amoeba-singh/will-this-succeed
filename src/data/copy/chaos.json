@@ -1,0 +1,218 @@
+{
+  "title": "Chaos Floor",
+  "sim": "Games only · invented headlines and numbers",
+  "intro": {
+    "title": "Welcome to the Chaos Floor",
+    "sub": "Chaar chhote games. Sab jaldi, sab thoda pagal. Sab ka ek funny result.",
+    "rules": [
+      "Play all four games to earn the Chaos Floor stamp.",
+      "Everything here is invented. No real tips, no real prices."
+    ],
+    "start": "Chaos mein kudo",
+    "leave": "Bahar niklo"
+  },
+  "hub": {
+    "title": "Pick a game",
+    "done": "Played",
+    "best": "Best {score}",
+    "back": "Back to the arcade",
+    "games": {
+      "fat": "Fat Finger",
+      "rumour": "Rumour Mill",
+      "bull": "Bull vs Bear",
+      "memes": "Meme chart gallery"
+    },
+    "blurbs": {
+      "fat": "Spot the order ticket that matches what the client asked.",
+      "rumour": "Real headline or rumour? Eight quick calls.",
+      "bull": "Mash the button. Twelve seconds. Win the tug of war.",
+      "memes": "Charts that explain nothing, beautifully."
+    }
+  },
+  "complete": {
+    "line": "All four games played.",
+    "stamp": "Chaos Floor stamp added to your passport."
+  },
+  "fat": {
+    "title": "Fat Finger",
+    "sub": "Client wants: {intent}. Pick the ticket that matches, before time runs out.",
+    "round": "Round {n} of {total}",
+    "score": "Score {score}",
+    "time": "{n}s",
+    "right": ["Sahi! Ungliyan control mein hain.", "Perfect ticket."],
+    "wrong": ["Arre! Ek extra zero aur lunch gaya.", "Galat ticket. Real mein ye news banta."],
+    "timeout": "Time up! Ticket bhejne se pehle dekhna padta hai.",
+    "slips": {
+      "extra-zero": "One extra zero on the quantity.",
+      "dropped-zero": "A zero went missing from the quantity.",
+      "decimal": "The decimal point slipped on the price.",
+      "side-flip": "Buy and sell got swapped."
+    },
+    "tiers": {
+      "low": ["Aapki ungliyan chai ke saath bhi tez hain, par ticket ke saath nahi."],
+      "mid": ["Decent. Ab dusri baar pehle padho, phir bhejo."],
+      "high": ["Zero errors, zero drama. Desk ke liye ready."]
+    },
+    "next": "Next",
+    "finish": "Finish"
+  },
+  "rumour": {
+    "title": "Rumour Mill",
+    "sub": "Real headline or rumour? Judge it and read the tell.",
+    "round": "Headline {n} of {total}",
+    "score": "Score {score}",
+    "real": "Real news",
+    "fake": "Rumour",
+    "source": "Source: {source}",
+    "right": ["Sahi pakde!", "Nose for news."],
+    "wrong": ["Arre, rumour ne chala diya.", "Galat. Par ab pehchaan jaoge."],
+    "tell": "Tell: {tell}",
+    "tiers": {
+      "low": ["Aap har forward pe bharosa karte ho, hai na?"],
+      "mid": ["Aadha sach, aadha rumour. Source check karna seekho."],
+      "high": ["Rumour mill aapse darta hai."]
+    },
+    "next": "Next",
+    "finish": "Finish",
+    "items": {
+      "r1": {
+        "headline": "Central bank leaves repo rate unchanged, cites inflation near target",
+        "source": "Official policy statement",
+        "tell": "Boring, sourced to the issuer, no drama. Real news usually is."
+      },
+      "r2": {
+        "headline": "Company X reports quarterly profit of 12 crore, filed with the exchange",
+        "source": "Exchange filing",
+        "tell": "A filing with numbers and a named venue. Easy to verify."
+      },
+      "r3": {
+        "headline": "Monsoon arrives on schedule, weather office confirms",
+        "source": "Weather office bulletin",
+        "tell": "An official office, a checkable claim."
+      },
+      "r4": {
+        "headline": "Rupee closes 8 paise lower against the dollar in thin trade",
+        "source": "Market close report",
+        "tell": "Small, specific, unexciting numbers. Typical of the real thing."
+      },
+      "r5": {
+        "headline": "Ratings agency keeps outlook on infrastructure firm stable",
+        "source": "Agency release",
+        "tell": "Dated, named, dull. That is a good sign."
+      },
+      "r6": {
+        "headline": "Index ends the day 0.3 per cent higher after a choppy session",
+        "source": "Market wrap",
+        "tell": "Small move, honest wording."
+      },
+      "r7": {
+        "headline": "Regulator issues draft circular on mutual fund disclosures, seeks public comments",
+        "source": "Regulator website",
+        "tell": "Drafts invite comments. Hype does not."
+      },
+      "r8": {
+        "headline": "Local train timetable revised from Monday, notice on station boards",
+        "source": "Railway notice",
+        "tell": "Practical, local, checkable at the station."
+      },
+      "f1": {
+        "headline": "BREAKING: Chai Co will TRIPLE by Friday, insider says, tell no one",
+        "source": "Forwarded by a cousin",
+        "tell": "'Tell no one' plus 'triple' plus 'insider' is the classic trio of a rumour."
+      },
+      "f2": {
+        "headline": "Guaranteed 40 per cent monthly returns, join before midnight",
+        "source": "Unknown group chat",
+        "tell": "Guaranteed returns do not exist, and the deadline is pure pressure."
+      },
+      "f3": {
+        "headline": "Secret merger of two giants leaked by my friend's friend's driver",
+        "source": "Friend of a friend",
+        "tell": "A chain of three people is not a source."
+      },
+      "f4": {
+        "headline": "Government to ban all trading tomorrow, sell everything NOW",
+        "source": "Anonymous post, all caps",
+        "tell": "Panic words, no source, no details."
+      },
+      "f5": {
+        "headline": "Penny stock Dabba Ltd set to 100x, screenshot attached",
+        "source": "Screenshot of a screenshot",
+        "tell": "Screenshots are easy to fake and rarely show context."
+      },
+      "f6": {
+        "headline": "Famous investor buys entire index, posts a blurry photo",
+        "source": "Account with a blue tick and four followers",
+        "tell": "Check who is actually speaking before you trust the badge."
+      },
+      "f7": {
+        "headline": "Astrologer predicts market crash exactly at 2:17 pm, pray accordingly",
+        "source": "Evening show, unnamed astrologer",
+        "tell": "Exact minute predictions are a giveaway."
+      },
+      "f8": {
+        "headline": "Exchange to shut for a week, a banker friend confirms",
+        "source": "Voice note, no name",
+        "tell": "A closure would be announced officially, not through a voice note."
+      }
+    }
+  },
+  "bull": {
+    "title": "Bull vs Bear",
+    "sub": "Pick a side. Press Space or click the button as fast as you can for twelve seconds.",
+    "bull": "Team Bull",
+    "bear": "Team Bear",
+    "press": "PUSH! (or Space)",
+    "time": "{n}s left",
+    "meter": "Meter {n}",
+    "start": "Start",
+    "tiers": {
+      "crushed": ["Bear ne kuchal diya. Chai pi ke wapas aao."],
+      "close": ["Kaante ki takkar. Bas thoda aur."],
+      "won": ["Aapne market ko dhakel diya!"],
+      "dominated": ["Dalal Street aapke naam."]
+    },
+    "result": "Your side got {score} of 100.",
+    "again": "Play again",
+    "back": "Back to the arcade"
+  },
+  "memes": {
+    "title": "Meme chart gallery",
+    "sub": "Charts that explain nothing, beautifully. Look at all six to finish.",
+    "seen": "Seen {n} of {total}",
+    "next": "Next chart",
+    "prev": "Previous",
+    "done": "Done",
+    "note": "Correlation is not causation. Chai is not causation either.",
+    "items": {
+      "m1": {
+        "title": "Chai sales vs Monday mood",
+        "caption": "Perfect correlation. Zero explanation."
+      },
+      "m2": {
+        "title": "Number of 'quick calls' vs how long the day felt",
+        "caption": "Quick is a relative term."
+      },
+      "m3": {
+        "title": "Spreadsheets named final_v7_REAL",
+        "caption": "The trend is clear: nothing is final."
+      },
+      "m4": {
+        "title": "Confidence vs experience",
+        "caption": "Peak confidence arrives right before the first real loss."
+      },
+      "m5": {
+        "title": "Forwarded stock tips vs actual returns",
+        "caption": "Inversely proportional. Sample size: our uncle."
+      },
+      "m6": {
+        "title": "Lift wait time at 9:58 am",
+        "caption": "The only chart that goes up when you are late."
+      }
+    }
+  },
+  "floor": {
+    "verb": "PLAY",
+    "label": "Chaos Arcade"
+  }
+}

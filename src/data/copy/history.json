@@ -1,0 +1,132 @@
+{
+  "title": "History Gallery",
+  "note": "Short, funny, mostly factual. Dates and figures are rounded and still waiting for a human fact-check.",
+  "intro": {
+    "title": "Welcome to the History Gallery",
+    "sub": "Teen bade din jinhone market ko sikhaya. Har ek mein chaar events aur ek lesson.",
+    "rules": [
+      "Walk through each era, then answer one question about its lesson.",
+      "Finish all three eras and the History Gallery stamp is yours."
+    ],
+    "start": "Time machine chalu",
+    "leave": "Bahar niklo"
+  },
+  "hub": {
+    "title": "Pick an era",
+    "done": "Done",
+    "back": "Back to the gallery"
+  },
+  "era": {
+    "step": "Event {n} of {total}",
+    "next": "Next event",
+    "lesson": "What we learned",
+    "ask": "Quick check",
+    "right": ["Sahi! History se seekha.", "Bilkul. Ye lesson yaad rakhna."],
+    "wrong": ["Galat, par ab lesson yaad rahega.", "Arre, dobara padho aur dekho."],
+    "retry": "Try again",
+    "finish": "Mark era done"
+  },
+  "complete": {
+    "line": "All three eras explored.",
+    "stamp": "History Gallery stamp added to your passport."
+  },
+  "eras": {
+    "e1992": {
+      "year": "1992",
+      "title": "The Big Bull Run and the Fall",
+      "blurb": "Markets sprint, a scam surfaces, and the rulebook gets serious.",
+      "events": [
+        {
+          "when": "Early 1992",
+          "text": "A huge rally pushes the Sensex to new highs above 4,000. Everyone is a genius."
+        },
+        {
+          "when": "April 1992",
+          "text": "Press reports expose a securities scam: bank money was being misused to pump up share prices."
+        },
+        {
+          "when": "After April",
+          "text": "The Sensex slides sharply over the following months as confidence cracks."
+        },
+        {
+          "when": "1992",
+          "text": "The market regulator SEBI gets statutory powers, and the National Stock Exchange is incorporated in November."
+        }
+      ],
+      "lesson": "When money moves faster than oversight, trouble follows. Good rules and good plumbing matter.",
+      "question": "What was the big structural fix that came out of 1992?",
+      "options": [
+        "A stronger market regulator and modern electronic exchange plumbing",
+        "Banning share trading for ever",
+        "Closing every exchange on Fridays"
+      ],
+      "spark": "Illustrative shape, not exact data."
+    },
+    "e2008": {
+      "year": "2008",
+      "title": "The Crisis That Went Global",
+      "blurb": "A US mortgage mess becomes everyone's problem.",
+      "events": [
+        {
+          "when": "January 2008",
+          "text": "The Sensex peaks around 21,000. Optimism is at an all-time high."
+        },
+        {
+          "when": "March 2008",
+          "text": "A major US investment bank is rescued in a hurry. Nervous glances all around."
+        },
+        {
+          "when": "15 September 2008",
+          "text": "Lehman Brothers files for bankruptcy and global markets panic."
+        },
+        {
+          "when": "Late October 2008",
+          "text": "The Sensex drops below 8,000, down by more than half from its peak."
+        }
+      ],
+      "lesson": "Heavy borrowing and tangled connections spread one firm's problem across the whole world.",
+      "question": "Why did the 2008 trouble spread so far, so fast?",
+      "options": [
+        "Too much borrowing tied lots of firms together",
+        "A sudden global shortage of chai",
+        "Too many public holidays"
+      ],
+      "spark": "Illustrative shape, not exact data."
+    },
+    "e2020": {
+      "year": "2020",
+      "title": "The Pandemic Plunge and Rebound",
+      "blurb": "Fear moves fast. So, it turns out, can recovery.",
+      "events": [
+        {
+          "when": "Feb to early Mar 2020",
+          "text": "News of a new virus spreads. Markets are still near highs, then they are not."
+        },
+        {
+          "when": "Mid March 2020",
+          "text": "A global selloff hits Indian markets. Circuit breakers trigger and trading is paused."
+        },
+        {
+          "when": "23 March 2020",
+          "text": "The Sensex falls to around 26,000, a multi-year low."
+        },
+        {
+          "when": "After March",
+          "text": "A sharp rebound follows, and a wave of first-time investors opens demat accounts."
+        }
+      ],
+      "lesson": "Fear is fast, recovery can be too, and circuit breakers exist so everyone gets a moment to breathe.",
+      "question": "Why does trading pause when a circuit breaker triggers?",
+      "options": [
+        "To give everyone a moment to breathe and think",
+        "So the clerks can have chai",
+        "To reset the Sensex back to 1,000"
+      ],
+      "spark": "Illustrative shape, not exact data."
+    }
+  },
+  "floor": {
+    "verb": "EXPLORE",
+    "label": "History timeline"
+  }
+}

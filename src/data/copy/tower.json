@@ -1,0 +1,47 @@
+{
+  "floors": {
+    "G": "Lobby",
+    "1": "Quiz Arena",
+    "2": "Chart Academy",
+    "3": "Trading Floor",
+    "4": "Risk Lab",
+    "5": "Chaos Floor",
+    "6": "History Gallery",
+    "7": "Chai Lounge",
+    "roof": "Terrace Garden",
+    "cafe1": "Brunch Court",
+    "cafe2": "Thali Terrace"
+  },
+  "lift": {
+    "verb": "RIDE",
+    "label": "Lift",
+    "title": "Kaunsi manzil?",
+    "close": "Rehne do",
+    "here": "You are here",
+    "stamped": "Stamped",
+    "soon": "Renovation chal rahi hai",
+    "rideLines": [
+      "Lift mein 7 log, 2 meetings, 1 chai.",
+      "Door closing… phir bhi koi aakar ghus gaya.",
+      "Kaun sa button dabaya? Sab ne dabaya.",
+      "Lift music nahi hai. Aapka dil hi dhak-dhak hai."
+    ],
+    "arriving": "Floor {floor}: {name}",
+    "locked": "Collect all 8 stamps"
+  },
+  "banner": "{name}",
+  "exit": {
+    "verb": "LEAVE",
+    "label": "Street exit",
+    "toast": "Bahar chalo."
+  },
+  "lobby": {
+    "reception": "Reception",
+    "directory": "Directory",
+    "welcome": "Welcome. Passport counter 'coming soon'. Lift is on the right.",
+    "kiosk": {
+      "verb": "OPEN",
+      "label": "Passport kiosk"
+    }
+  }
+}

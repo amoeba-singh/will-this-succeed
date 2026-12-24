@@ -1,0 +1,114 @@
+{
+  "title": "Chart Academy",
+  "intro": {
+    "title": "Chart Academy",
+    "sub": "Candles padhna seekho: trend, pattern aur agla move. Sab data simulated hai, koi asli price nahi.",
+    "rules": [
+      "Twelve quick challenges: four trends, four patterns, four next-move calls.",
+      "Press 1 to 4 or click an answer. Each right answer is worth 100.",
+      "Next-move calls follow the textbook lean. Asli market itna sharif nahi hota.",
+      "Finish all twelve and the Chart Academy stamp is yours."
+    ],
+    "start": "Chalo, chart kholte hain",
+    "leave": "Bahar niklo"
+  },
+  "kinds": {
+    "trend": {
+      "name": "Trend reading",
+      "ask": "Is chart ka trend kya hai?"
+    },
+    "pattern": {
+      "name": "Pattern spotting",
+      "ask": "Last candle(s) ka pattern kya hai?"
+    },
+    "nextmove": {
+      "name": "Next move",
+      "ask": "Textbook ke hisaab se agla move?"
+    }
+  },
+  "options": {
+    "trend-up": "Uptrend",
+    "trend-down": "Downtrend",
+    "trend-sideways": "Sideways",
+    "hammer": "Hammer",
+    "shooting-star": "Shooting star",
+    "doji": "Doji",
+    "bullish-engulfing": "Bullish engulfing",
+    "bearish-engulfing": "Bearish engulfing",
+    "move-up": "Likely up",
+    "move-down": "Likely down"
+  },
+  "progress": "Challenge {n} of {total}",
+  "score": "Score {score}",
+  "streak": "Streak x{n}",
+  "next": "Next",
+  "finish": "See results",
+  "revealNote": "Dimmed candles show what happened next.",
+  "chartLabel": "Simulated candlestick chart with {n} candles",
+  "feedback": {
+    "correct": [
+      "Sahi pakde!",
+      "Bilkul theek. Chart aapse baat karta hai.",
+      "Boom. Analyst material.",
+      "Ekdum sahi."
+    ],
+    "wrong": [
+      "Arre, thoda aur dhyan se.",
+      "Koi baat nahi, chart bhi kabhi kabhi confuse karta hai.",
+      "Galat, par seekhne ka mauka hai.",
+      "Oops. Agli baar pakka."
+    ],
+    "answerWas": "Answer: {answer}"
+  },
+  "explain": {
+    "trend-up": "Closes ek line mein upar ki taraf ja rahe hain: higher highs, higher lows.",
+    "trend-down": "Closes neeche ki taraf slide kar rahe hain: lower highs, lower lows.",
+    "trend-sideways": "Price ek range mein ghoom raha hai, na upar na neeche. Breakout ka intezaar.",
+    "hammer": "Chhoti body upar, lambi neeche ki wick. Girte market mein buyers ne neeche se wapas kheench liya.",
+    "shooting-star": "Chhoti body neeche, lambi upar ki wick. Chadhte market mein buyers upar pahunche par tik nahi paye.",
+    "doji": "Open aur close lagbhag same. Buyers aur sellers dono confused. Wait and see.",
+    "bullish-engulfing": "Chhoti laal candle ke baad badi hari candle jo use poora nigal jaye. Buyers ne control le liya.",
+    "bearish-engulfing": "Chhoti hari candle ke baad badi laal candle jo use poora nigal jaye. Sellers ne control le liya.",
+    "next-hammer": "Hammer girte market ke baad aaya, isliye textbook kehti hai bounce. Phir bhi stop-loss lagao.",
+    "next-bullish-engulfing": "Bullish engulfing ke baad textbook upar ka move maanti hai. Confirmation ka intezaar karna samajhdari hai.",
+    "next-shooting-star": "Shooting star chadhte market ke baad aaya, isliye textbook kehti hai pullback.",
+    "next-bearish-engulfing": "Bearish engulfing ke baad textbook neeche ka move maanti hai. Yaad rakho: pattern guarantee nahi hota."
+  },
+  "results": {
+    "title": "Academy complete",
+    "score": "{score} of {max}",
+    "correct": "{n} of {total} correct",
+    "best": "Best streak: {n}",
+    "stamp": "Chart Academy stamp added to your passport.",
+    "close": "Back to the floor",
+    "disclaimer": "Simulated data, learning only. Koi asli price ya advice nahi.",
+    "takeaway": "Rank: {rank}",
+    "ranks": {
+      "paper": {
+        "name": "Paper Trader",
+        "line": "Abhi sirf kaagaz pe. Perfect jagah seekhne ke liye."
+      },
+      "swing": {
+        "name": "Swing Learner",
+        "line": "Trend samajh aane laga hai. Patterns pe aur dhyan do."
+      },
+      "desk": {
+        "name": "Desk Analyst",
+        "line": "Solid. Aap chart dekh ke chai nahi girate."
+      },
+      "quant": {
+        "name": "Chart Whisperer",
+        "line": "Candles aapse baat karte hain. Impressive."
+      },
+      "guru": {
+        "name": "Chart Guru",
+        "line": "Poori Academy hila di. Ab sabko sikhana padega."
+      }
+    }
+  },
+  "floor": {
+    "verb": "STUDY",
+    "label": "Chart Academy",
+    "table": "Chart table"
+  }
+}

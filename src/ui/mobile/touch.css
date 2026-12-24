@@ -1,0 +1,78 @@
+.touch-stick,
+.touch-buttons {
+  position: absolute;
+  bottom: var(--sp-5);
+  z-index: 1;
+  pointer-events: auto;
+  touch-action: none;
+  user-select: none;
+}
+
+.touch-stick {
+  left: var(--sp-5);
+  display: grid;
+  width: 9.5rem;
+  height: 9.5rem;
+  border: 3px solid rgb(255 255 255 / 65%);
+  border-radius: 50%;
+  background: rgb(18 14 10 / 45%);
+  box-shadow: 0 0 0 2px rgb(0 0 0 / 35%);
+  place-items: center;
+}
+
+.touch-knob {
+  width: 3.6rem;
+  height: 3.6rem;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 75%);
+  pointer-events: none;
+}
+
+.touch-buttons {
+  right: var(--sp-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  align-items: flex-end;
+}
+
+.touch-btn {
+  min-width: 5.5rem;
+  padding: var(--sp-3) var(--sp-4);
+  border: 2px solid var(--border-strong);
+  border-radius: var(--radius-pill);
+  background: rgb(18 14 10 / 80%);
+  color: var(--text);
+  font: inherit;
+  font-weight: 700;
+}
+
+.touch-btn.is-on,
+.touch-interact.is-ready {
+  border-color: var(--brand-accent);
+  background: var(--brand-accent);
+  color: #1a1209;
+}
+
+.touch-interact {
+  min-width: 7rem;
+  min-height: 4rem;
+}
+
+/* Phones: the minimap and quest card move up so the thumbs have the bottom corners. */
+.touch-ui .minimap,
+.touch-ui .minimap-fold {
+  top: 4.4rem;
+  right: var(--sp-3);
+  bottom: auto;
+  left: auto;
+}
+
+.touch-ui .hud-quest {
+  top: 4.4rem;
+  max-width: 55vw;
+}
+
+.touch-ui .npc-dialog {
+  bottom: var(--sp-3);
+}

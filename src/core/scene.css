@@ -1,0 +1,72 @@
+.world-canvas {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-canvas);
+}
+
+.scene-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-scene);
+  pointer-events: none;
+}
+
+.scene-placeholder {
+  position: absolute;
+  left: 50%;
+  bottom: 12%;
+  display: grid;
+  gap: var(--sp-1);
+  max-width: min(32rem, 90vw);
+  padding: var(--sp-3) var(--sp-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text);
+  text-align: center;
+  transform: translateX(-50%);
+  backdrop-filter: blur(6px);
+}
+
+.scene-placeholder span {
+  color: var(--text-dim);
+  font-size: var(--fs-sm);
+}
+
+.fade-layer {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-fade);
+  background: #000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--dur-slow) var(--ease-out);
+}
+
+.fade-layer.is-black {
+  opacity: 1;
+  pointer-events: auto; /* swallow clicks while the scene swaps */
+}
+
+.scene-overlay.is-hidden {
+  display: none;
+}
+
+.scene-error-detail {
+  max-width: 90vw;
+  margin-top: var(--sp-2);
+  color: var(--text-dim);
+  font-size: var(--fs-xs);
+  word-break: break-word;
+}
+
+.scene-placeholder button {
+  margin-top: var(--sp-3);
+  padding: var(--sp-2) var(--sp-4);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}

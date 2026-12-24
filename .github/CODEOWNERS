@@ -1,0 +1,36 @@
+# Replace the placeholders with real GitHub usernames when owners are assigned (see PROGRESS.md).
+# Workstream A: Engine and World      -> @OWNER_A
+# Workstream B: Journey and Avatar    -> @OWNER_B
+# Workstream C: Floors and Activities -> @OWNER_C
+# Workstream D: UI, Hall of Fame      -> @OWNER_D
+# Phase 0 owner: foundation           -> @OWNER_0
+#
+# Uncomment and edit once usernames exist. Unknown users make GitHub ignore the whole file.
+
+# /src/core/                              @OWNER_A
+# /src/scenes/district/                   @OWNER_A
+# /src/scenes/tower/shell/                @OWNER_A
+# /src/scenes/tower/lift/                 @OWNER_A
+# /src/config/flags.ts                    @OWNER_A
+# /src/assets/                            @OWNER_A
+#
+# /src/scenes/landing/                    @OWNER_B
+# /src/scenes/stationPicker/              @OWNER_B
+# /src/scenes/avatar/                     @OWNER_B
+# /src/scenes/commute/                    @OWNER_B
+# /src/data/stations.json                 @OWNER_B
+#
+# /src/scenes/tower/floors/0*             @OWNER_C
+# /src/activities/                        @OWNER_C
+# /src/data/quiz.json                     @OWNER_C
+#
+# /src/ui/                                @OWNER_D
+# /src/scenes/tower/floors/roof/          @OWNER_D
+# /src/data/members.json                  @OWNER_D
+# /src/config/tokens.css                  @OWNER_D
+# /scripts/                               @OWNER_D
+# /docs/                                  @OWNER_D
+#
+# /src/contracts/                         @OWNER_0 @OWNER_A @OWNER_B @OWNER_C @OWNER_D
+# /package.json                           @OWNER_0
+# /.github/                               @OWNER_0

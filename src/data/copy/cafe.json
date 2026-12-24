@@ -1,0 +1,118 @@
+{
+  "dining": {
+    "verb": "SIT",
+    "label": "Dining area"
+  },
+  "cafe1": {
+    "counters": {
+      "tiffin": {
+        "verb": "ORDER",
+        "name": "South Indian Tiffin",
+        "lines": [
+          "Idli, dosa, vada. Sambar is unlimited, patience is not.",
+          "Masala dosa ready. It is crispier than most quarterly targets.",
+          "Ek plate idli: soft, steady, zero volatility."
+        ]
+      },
+      "chaat": {
+        "verb": "ORDER",
+        "name": "Chaat Corner",
+        "lines": [
+          "Sev puri with extra chutney. Risk appetite: high.",
+          "Pani puri time. Aim for the whole puri, not the stock tip.",
+          "Bhel mixed. Diversified portfolio, but crunchy."
+        ]
+      },
+      "sandwich": {
+        "verb": "ORDER",
+        "name": "Sandwich & Toast",
+        "lines": [
+          "Grilled sandwich, cut in triangles, as per the law.",
+          "Butter toast: the original safe haven asset.",
+          "Veg club sandwich. Three layers, like a good hedge."
+        ]
+      },
+      "juice": {
+        "verb": "ORDER",
+        "name": "Juice Bar",
+        "lines": [
+          "Fresh mosambi, no sugar, no regrets.",
+          "Watermelon juice: 92 percent water, 100 percent mood.",
+          "Mixed fruit juice. Index fund of the beverage world."
+        ]
+      }
+    },
+    "chai": {
+      "verb": "SIP",
+      "name": "Chai Point",
+      "lines": [
+        "Cutting chai in a glass. The meeting can wait.",
+        "Adrak chai poured. Fund manager approved.",
+        "Masala chai: ek ghoont, ek idea."
+      ]
+    },
+    "dining": {
+      "lines": [
+        "Pick a table. Phone face down, tiffin face up.",
+        "Table mil gayi! Ab bas lunch ka NAV check karo.",
+        "Dining area: where deals close and samosas open."
+      ]
+    }
+  },
+  "cafe2": {
+    "counters": {
+      "thali": {
+        "verb": "ORDER",
+        "name": "Thali Counter",
+        "lines": [
+          "Full thali: dal, sabzi, roti, rice, and a sweet. Balanced portfolio.",
+          "Unlimited rotis. Finally, a free lunch exists.",
+          "Thali served. Please do not time the market between courses."
+        ]
+      },
+      "rolls": {
+        "verb": "ORDER",
+        "name": "Roll Station",
+        "lines": [
+          "Paneer roll, extra green chutney. Handle with both hands.",
+          "Egg roll, double egg. Risk-on.",
+          "Kathi roll wrapped tight, like a good stop-loss."
+        ]
+      },
+      "wok": {
+        "verb": "ORDER",
+        "name": "Wok Stop",
+        "lines": [
+          "Hakka noodles tossed high. Volatility, but tasty.",
+          "Veg fried rice. Boring, steady, loved by everyone.",
+          "Manchurian gravy ready. Yes, the dry one also exists."
+        ]
+      },
+      "mithai": {
+        "verb": "ORDER",
+        "name": "Mithai Counter",
+        "lines": [
+          "Gulab jamun: guaranteed return of one smile.",
+          "Jalebi hot and fresh. Compounding, but sticky.",
+          "Barfi box ready. Share it, or hide it. Your call."
+        ]
+      }
+    },
+    "chai": {
+      "verb": "SIP",
+      "name": "Chai Point",
+      "lines": [
+        "Kadak chai, extra ginger. The only thing here that is always hot.",
+        "Tulsi chai poured. Calm like a flat chart.",
+        "Chai and biscuit. The oldest trade on the floor."
+      ]
+    },
+    "dining": {
+      "lines": [
+        "Window seat if you can. The city looks calmer from here.",
+        "Eat first, argue about the quarterly review later.",
+        "Thali Terrace tables: sturdy, spill-proof, mostly."
+      ]
+    }
+  }
+}

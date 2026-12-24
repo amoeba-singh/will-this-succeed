@@ -1,0 +1,22 @@
+{
+  "coffee": {
+    "verb": "POUR",
+    "label": "Coffee machine",
+    "lines": [
+      "Ek cutting coffee, no sugar. Ab kaam shuru.",
+      "The machine says: 'Please wait.' Same advice as the market.",
+      "Coffee ready. Meeting ko ab 5 minute aur milenge.",
+      "Strong coffee, weak wifi. Perfect combo."
+    ]
+  },
+  "fruit": {
+    "verb": "GRAB",
+    "label": "Fruit counter",
+    "lines": [
+      "Ek seb roz, risk management door.",
+      "Fresh fruit: the only asset that is up today and rotten by Friday.",
+      "Banana le lo. Sabse stable return.",
+      "Papaya or pomegranate? Diversify, bhai."
+    ]
+  }
+}

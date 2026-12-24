@@ -1,0 +1,80 @@
+{
+  "title": "Chai Lounge",
+  "intro": {
+    "title": "Welcome to the Chai Lounge",
+    "sub": "Yahan koi score nahi. Bas yaadein, jokes aur ek vending machine jo ajeeb advice deti hai.",
+    "rules": [
+      "Visit all four corners: the memories board, jokes wall, guestbook and vending machine.",
+      "Do that and the Chai Lounge stamp is yours."
+    ],
+    "start": "Chai lete hain",
+    "leave": "Bahar niklo"
+  },
+  "tabs": {
+    "memories": "Memories board",
+    "jokes": "Inside jokes",
+    "guestbook": "Guestbook",
+    "vending": "Vending machine"
+  },
+  "visited": "Visited",
+  "memories": {
+    "title": "Memories board",
+    "sub": "Placeholder batchmates for now. Real names, photos and quotes appear only with consent.",
+    "anon": "A batchmate",
+    "empty": "No memories yet."
+  },
+  "jokes": {
+    "title": "Inside jokes wall",
+    "sub": "Sticky notes from the batch. Tap one to give it a chai.",
+    "chai": "{n} chai",
+    "items": [
+      "Pehle chai, phir risk.",
+      "Meeting could have been a message. Message could have been a chai.",
+      "Stop-loss is a love language.",
+      "It works on my laptop.",
+      "We do not talk about the lift incident.",
+      "Ek aur 5 minute, then we leave. (It was 40 minutes.)",
+      "The spreadsheet has trust issues.",
+      "Bull market, bear market, biscuit market.",
+      "Diversify: keep chai in more than one cup.",
+      "Final_v7_REAL_final.xlsx"
+    ]
+  },
+  "guestbook": {
+    "title": "Guestbook",
+    "sub": "Leave a line for the batch. It stays on this device only.",
+    "nick": "Nickname",
+    "message": "Your message",
+    "sign": "Sign the guestbook",
+    "empty": "Be the first to sign.",
+    "note": "Local only. Nothing is uploaded.",
+    "max": "{n} characters left"
+  },
+  "vending": {
+    "title": "Vending machine",
+    "sub": "Insert a virtual coin. Receive unsolicited advice.",
+    "coin": "Insert coin",
+    "seen": "Tips collected: {n}",
+    "empty": "The machine hums. Press the button.",
+    "tips": [
+      "Read the footnote. The footnote is where the truth lives.",
+      "Never invest in anything you cannot explain to your chai-wala.",
+      "Sleep matters more than one more chart.",
+      "Past returns are not a promise. Neither is 'quick call'.",
+      "If everyone is excited, check who is selling.",
+      "Write down why you made a trade. Future you will be curious.",
+      "Hydrate. Dehydrated people make fat-finger errors.",
+      "Ask the dumb question first. Someone else is wondering too.",
+      "Save your work. Save it again.",
+      "Stop-loss first, bravado later."
+    ]
+  },
+  "complete": {
+    "line": "All four corners visited.",
+    "stamp": "Chai Lounge stamp added to your passport."
+  },
+  "floor": {
+    "verb": "CHILL",
+    "label": "Chai Lounge"
+  }
+}

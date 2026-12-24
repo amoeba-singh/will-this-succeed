@@ -1,0 +1,396 @@
+[
+  {
+    "id": "p1",
+    "name": "Member 01",
+    "desk": "Pod A",
+    "oneLiner": "Pehle chai, phir risk.",
+    "favouriteMemory": "The day the lift stopped at floor 4 and we held an impromptu quiz.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    },
+    "award": "Chai Champion"
+  },
+  {
+    "id": "p2",
+    "name": "Member 02",
+    "desk": "Pod A",
+    "oneLiner": "Ctrl+Z is a lifestyle.",
+    "favouriteMemory": "Chai at 4 pm, every single day, no exceptions.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    }
+  },
+  {
+    "id": "p3",
+    "name": "Member 03",
+    "desk": "Pod A",
+    "oneLiner": "Ask me about my stop-loss. Actually, don't.",
+    "favouriteMemory": "First time our mock trade made money. Cue the bell.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    }
+  },
+  {
+    "id": "p4",
+    "name": "Member 04",
+    "desk": "Pod A",
+    "oneLiner": "Fluent in Excel and sarcasm.",
+    "favouriteMemory": "The fire drill where everyone took the laptops first.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    },
+    "award": "Stop-Loss Samurai"
+  },
+  {
+    "id": "p5",
+    "name": "Member 05",
+    "desk": "Pod B",
+    "oneLiner": "Will diversify for snacks.",
+    "favouriteMemory": "Debugging the same spreadsheet for three hours, only to find a typo.",
+    "consent": {
+      "name": false,
+      "photo": false,
+      "quote": true
+    }
+  },
+  {
+    "id": "p6",
+    "name": "Member 06",
+    "desk": "Pod B",
+    "oneLiner": "Powered by filter coffee and optimism.",
+    "favouriteMemory": "Sitting through the first risk training with wide eyes.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    }
+  },
+  {
+    "id": "p7",
+    "name": "Member 07",
+    "desk": "Pod B",
+    "oneLiner": "I read the footnotes.",
+    "favouriteMemory": "The batch photo where somebody blinked. Everybody.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    }
+  },
+  {
+    "id": "p8",
+    "name": "Member 08",
+    "desk": "Pod B",
+    "oneLiner": "Bull in the streets, bear in the sheets (of paper).",
+    "favouriteMemory": "Our first all-nighter before a deadline, powered by biscuits.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    },
+    "award": "Spreadsheet Sorcerer"
+  },
+  {
+    "id": "p9",
+    "name": "Member 09",
+    "desk": "Pod C",
+    "oneLiner": "Currently 80% caffeine.",
+    "favouriteMemory": "Getting lost between floors 3 and 5, twice.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    }
+  },
+  {
+    "id": "p10",
+    "name": "Member 10",
+    "desk": "Pod C",
+    "oneLiner": "Trust the process, check the formula.",
+    "favouriteMemory": "The group chat that never slept.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    }
+  },
+  {
+    "id": "p11",
+    "name": "Member 11",
+    "desk": "Pod C",
+    "oneLiner": "Sorry, I was on mute.",
+    "favouriteMemory": "Learning what a basis point is, out loud, in front of everyone.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": false
+    }
+  },
+  {
+    "id": "p12",
+    "name": "Member 12",
+    "desk": "Pod C",
+    "oneLiner": "Naps are a hedge.",
+    "favouriteMemory": "The Friday quiz nobody wanted to lose.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    },
+    "award": "Quiz Master"
+  },
+  {
+    "id": "p13",
+    "name": "Member 13",
+    "desk": "Pod D",
+    "oneLiner": "Keep calm and rebalance.",
+    "favouriteMemory": "Finding the one good chair in the pantry.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    }
+  },
+  {
+    "id": "p14",
+    "name": "Member 14",
+    "desk": "Pod D",
+    "oneLiner": "I came for the data, stayed for the chai.",
+    "favouriteMemory": "Our first live demo, and the projector died.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    }
+  },
+  {
+    "id": "p15",
+    "name": "Member 15",
+    "desk": "Pod D",
+    "oneLiner": "It was working yesterday.",
+    "favouriteMemory": "Splitting one samosa eight ways.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    },
+    "award": "Lift Philosopher"
+  },
+  {
+    "id": "p16",
+    "name": "Member 16",
+    "desk": "Pod D",
+    "oneLiner": "Plan A: coffee. Plan B: more coffee.",
+    "favouriteMemory": "Realising the model was right and I was wrong.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    }
+  },
+  {
+    "id": "p17",
+    "name": "Member 17",
+    "desk": "Pod E",
+    "oneLiner": "Deadlines are suggestions with consequences.",
+    "favouriteMemory": "The monsoon commute that took three hours.",
+    "consent": {
+      "name": false,
+      "photo": false,
+      "quote": true
+    }
+  },
+  {
+    "id": "p18",
+    "name": "Member 18",
+    "desk": "Pod E",
+    "oneLiner": "Always bring a charger.",
+    "favouriteMemory": "Sharing one charger across the whole pod.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    }
+  },
+  {
+    "id": "p19",
+    "name": "Member 19",
+    "desk": "Pod E",
+    "oneLiner": "Variance is my middle name.",
+    "favouriteMemory": "The mock trade that went to zero in two candles.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    },
+    "award": "Fat-Finger Survivor"
+  },
+  {
+    "id": "p20",
+    "name": "Member 20",
+    "desk": "Pod E",
+    "oneLiner": "Optimist with a stop-loss.",
+    "favouriteMemory": "Presenting to people I had only seen on slides.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    }
+  },
+  {
+    "id": "p21",
+    "name": "Member 21",
+    "desk": "Pod F",
+    "oneLiner": "Will trade tips for biscuits.",
+    "favouriteMemory": "Learning to read a balance sheet at 11 pm.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    }
+  },
+  {
+    "id": "p22",
+    "name": "Member 22",
+    "desk": "Pod F",
+    "oneLiner": "Quietly competitive about quizzes.",
+    "favouriteMemory": "The standing ovation for a working formula.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    }
+  },
+  {
+    "id": "p23",
+    "name": "Member 23",
+    "desk": "Pod F",
+    "oneLiner": "Window seat or nothing.",
+    "favouriteMemory": "Getting the lift to ourselves for the first time.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    },
+    "award": "Last Bench Legend"
+  },
+  {
+    "id": "p24",
+    "name": "Member 24",
+    "desk": "Pod F",
+    "oneLiner": "Ask me about duration. Or don't.",
+    "favouriteMemory": "Chai refills, plural, daily.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    }
+  },
+  {
+    "id": "p25",
+    "name": "Member 25",
+    "desk": "Pod G",
+    "oneLiner": "Weekend warrior of the spreadsheet.",
+    "favouriteMemory": "Writing my first memo and deleting it twice.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    }
+  },
+  {
+    "id": "p26",
+    "name": "Member 26",
+    "desk": "Pod G",
+    "oneLiner": "I volunteer as tribute (for snacks).",
+    "favouriteMemory": "Midnight pizza, morning stand-up.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    }
+  },
+  {
+    "id": "p27",
+    "name": "Member 27",
+    "desk": "Pod G",
+    "oneLiner": "Meeting survivor.",
+    "favouriteMemory": "Someone finally fixing the printer.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    },
+    "award": "Bull Whisperer"
+  },
+  {
+    "id": "p28",
+    "name": "Member 28",
+    "desk": "Pod G",
+    "oneLiner": "The last one to leave the pantry.",
+    "favouriteMemory": "The dabba swap tradition.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    }
+  },
+  {
+    "id": "p29",
+    "name": "Member 29",
+    "desk": "Pod H",
+    "oneLiner": "Pro at naming files.",
+    "favouriteMemory": "Our favourite window seat, taken in rotation.",
+    "consent": {
+      "name": false,
+      "photo": false,
+      "quote": true
+    }
+  },
+  {
+    "id": "p30",
+    "name": "Member 30",
+    "desk": "Pod H",
+    "oneLiner": "My hobby is hobbies.",
+    "favouriteMemory": "The mentor who said 'good question' and meant it.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    },
+    "award": "Good Question Guild"
+  },
+  {
+    "id": "p31",
+    "name": "Member 31",
+    "desk": "Pod H",
+    "oneLiner": "Dry humour, wet umbrella.",
+    "favouriteMemory": "Rain on the glass, code on the screen.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    }
+  },
+  {
+    "id": "p32",
+    "name": "Member 32",
+    "desk": "Pod H",
+    "oneLiner": "Here for the long run.",
+    "favouriteMemory": "Walking out together on the last day.",
+    "consent": {
+      "name": true,
+      "photo": false,
+      "quote": true
+    },
+    "award": "Closing Bell Ringer"
+  }
+]

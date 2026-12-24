@@ -1,0 +1,116 @@
+.fno-sim {
+  margin: 0 0 var(--sp-2);
+  color: var(--brand-accent);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.fno-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  margin: 0 0 var(--sp-3);
+  padding: 0;
+  border: 0;
+}
+
+.fno-group legend {
+  margin-bottom: var(--sp-1);
+  color: var(--text-dim);
+  font-size: var(--fs-sm);
+}
+
+.fno-choice {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--sp-2) var(--sp-3);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  background: #0b1018;
+  color: var(--text);
+  font: inherit;
+  font-size: var(--fs-sm);
+  text-align: left;
+  cursor: pointer;
+}
+
+.fno-choice span {
+  color: var(--text-dim);
+  font-size: var(--fs-xs);
+}
+
+.fno-choice.is-on {
+  border-color: var(--brand-accent);
+  background: rgb(239 182 93 / 12%);
+}
+
+.fno-choice:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.fno-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2) var(--sp-4);
+  margin-bottom: var(--sp-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.fno-up {
+  color: #3fa796;
+}
+
+.fno-down {
+  color: #e4572e;
+}
+
+.fno-board {
+  margin: var(--sp-3) 0;
+  padding: var(--sp-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.fno-board h3 {
+  margin: 0 0 var(--sp-2);
+  font-size: var(--fs-md);
+}
+
+.fno-board ol {
+  margin: 0 0 var(--sp-2);
+  padding-left: var(--sp-4);
+}
+
+.fno-board li {
+  padding: 2px 0;
+}
+
+.fno-board li > span:last-child {
+  float: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.fno-board li.is-you {
+  color: var(--brand-accent);
+  font-weight: 700;
+}
+
+.fno-optin {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-size: var(--fs-sm);
+}
+
+.fno-nick {
+  margin: var(--sp-2) 0;
+  padding: var(--sp-1) var(--sp-3);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-pill);
+  background: #0b1018;
+  color: var(--text);
+  font: inherit;
+}

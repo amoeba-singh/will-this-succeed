@@ -1,0 +1,218 @@
+{
+  "ui": {
+    "verb": "TALK",
+    "more": "Aur kuch?",
+    "bye": "Chalo, bye"
+  },
+  "raju": {
+    "name": "Raju Bhaiya",
+    "role": "Chai cart",
+    "lines": [
+      "Chai ya cutting? Dono ka rate same hai: ek chhota sa smile.",
+      "Market gir gaya? Chai pi lo. Market chadh gaya? Chai pi lo. Mera hisaab simple hai.",
+      "Upar tower mein sab 'risk management' bolte hain. Main bolta hoon: doodh ubal gaya toh gaya.",
+      "Ek bar ek analyst ne udhaar maanga. Maine bola, pehle stop-loss lagao."
+    ],
+    "rain": [
+      "Barish mein chai ka rate nahi badhta, bas line lambi ho jaati hai.",
+      "Chai aur bhutta, monsoon ka official combo. Tum kya loge?",
+      "Paani bhar gaya? Mere cart ke neeche mat jaana, wahan meri sabse badi FD hai."
+    ],
+    "festival": [
+      "Aaj mela jaisa mahaul hai. Special masala chai, sirf aaj ke liye.",
+      "Lantern ke neeche chai ka swaad double hota hai."
+    ]
+  },
+  "sunita": {
+    "name": "Sunita Tai",
+    "role": "Vada cart",
+    "lines": [
+      "Garam vada, thandi chutney, aur teen minute ki deadline. Sab ready hai.",
+      "Tower wale roz order karte hain 'less oil'. Phir doosra vada bhi maangte hain.",
+      "Meri line sabse lambi hai. Isko bolte hain demand and supply.",
+      "Pav kam padta hai toh bhaav badh jaata hai. Yeh toh economics hai, beta."
+    ]
+  },
+  "auto": {
+    "name": "Auto Uncle",
+    "role": "Waiting for a fare",
+    "lines": [
+      "Meter se chalenge. Meter kharab hai, toh meter-jaisa hi rate.",
+      "Goregaon se Goregaon? Sirf teen kilometre ka loop hai, bhaiya. Par chalo.",
+      "Traffic? Traffic toh mere liye ek dost hai. Roz milta hai.",
+      "Aaj subah ek student ne poocha, 'Nifty kitna hai?' Maine bola, 'Mere auto ka mileage 22 hai.'"
+    ],
+    "rain": [
+      "Barish mein meter nahi chalta, mood chalta hai. Double rate, bhaiya.",
+      "Paani bhara hai, aap tower tak paidal hi jao. Main sirf raasta dikha sakta hoon."
+    ]
+  },
+  "guard": {
+    "name": "Guard Dada",
+    "role": "Tower entrance",
+    "lines": [
+      "Pass dikhao. Arre, pass nahi hai? Toh chai dikhao.",
+      "Das saal se yahin khada hoon. Mujhe market ka sab pata hai, sirf bhaav nahi pata.",
+      "Upar chalo, das floors hain. Aath pe stamp milta hai, do pe khana. Mujhe bhi ek chahiye, par wahan guard allowed nahi.",
+      "Lift mein hamesha ek aadmi 'sorry' bolke last second mein ghus jaata hai."
+    ]
+  },
+  "meera": {
+    "name": "Meera",
+    "role": "Late for something",
+    "lines": [
+      "Sorry, late ho rahi hoon. Meeting ka agenda pata nahi, par late ho rahi hoon.",
+      "Mera stop-loss mere train ke time pe laga hai. Chuk gayi toh sab bikega.",
+      "Kal ek chart dekha jo seedha upar ja raha tha. Phir mera phone gir gaya.",
+      "Sunna, kya tumhare paas 'quick question' hai? Mere paas 'quick answer' kabhi nahi hota."
+    ]
+  },
+  "karan": {
+    "name": "Karan",
+    "role": "Staring at his phone",
+    "lines": [
+      "Ruko, ek reel khatam kar lun. Dedh ghanta ho gaya.",
+      "Mera portfolio hara hai. Matlab mera, nahi, mere phone ki battery ka.",
+      "Sab keh rahe hain 'diversify karo'. Maine toh chai bhi alag-alag jagah se pee li.",
+      "Maine ek tip suni thi. Phir tip sunane wala bhi gayab ho gaya."
+    ]
+  },
+  "jogger": {
+    "name": "Jogger Jiya",
+    "role": "Morning run, any time",
+    "lines": [
+      "Mere splits ek market recovery jaise hain: dheere shuru, phir achanak tez.",
+      "Hu... hu... ek second... pehle saans, phir baat.",
+      "Roz 5 kilometre. Return mein sirf pasina. Par yeh bhi ek asset hai.",
+      "Bull ke statue ke charon taraf dauda. Bear ne piche se awaaz di: 'Dheere!'"
+    ]
+  },
+  "asha": {
+    "name": "Asha",
+    "role": "Reception",
+    "lines": [
+      "Namaste, tower mein swagat hai. Appointment hai? Nahi? Koi baat nahi, appointment toh sabka life mein bhi nahi hai.",
+      "Lift wahan hai, seedha. Das floors hain, aath stamp wale. Passport jeb mein rakhna.",
+      "Mat poochho 'Is the market open?' Yahan sab hamesha open hai, par sab band bhi hai.",
+      "Chai peena hai toh saatvi manzil. Wahan ki chai ka koi hisaab nahi."
+    ]
+  },
+  "lobbyGuard": {
+    "name": "Security Kaka",
+    "role": "Watching the lift",
+    "lines": [
+      "Lift ko dhyan se dekh raha hoon. Sab ko lagta hai woh unki raah dekh raha hai.",
+      "Kaun sa floor? Jo bhi ho, jaldi karo. Lift ko bhi kaam hai.",
+      "Aath stamp ho jaaye toh chhat khulti hai. Mujhe bhi bas ek baar dekhni hai.",
+      "Main pehle trading karta tha. Ab sirf chai ke prices dekhta hoon."
+    ]
+  },
+  "chaiBhaiya": {
+    "name": "Chai Bhaiya",
+    "role": "Lounge counter",
+    "lines": [
+      "Yahan chai kabhi thandi nahi hoti. Kyunki yahan koi akela nahi aata.",
+      "Table pe memory likh do. Main padhunga nahi, bas chai laaunga.",
+      "Doodh, adrak, ilaichi, aur ek chhoti si kahani. Recipe wahi hai.",
+      "Floor 9 pe aake sab kehte hain 'bas 5 minute'. Phir ek ghanta."
+    ]
+  },
+  "intern": {
+    "name": "Intern Ishaan",
+    "role": "Carrying 4 cups",
+    "lines": [
+      "Chaar chai, do kam cheeni, ek bina doodh. Mera sabse mushkil order.",
+      "Sab ne kaha 'quick favour'. Ab main poore floor ka favourite hoon.",
+      "Maine ek Excel sheet khol di thi. Ab woh khud ko band nahi karti.",
+      "Mujhe bola gaya 'proactive raho'. Toh main chai le aaya, bina poochhe."
+    ]
+  },
+  "phoolwali": {
+    "name": "Phoolwali Tai",
+    "role": "Flower stall",
+    "lines": [
+      "Gajra lo, gajra! Interview ho ya IPO, fresh dikhna zaroori hai.",
+      "Gulab ka rate bhi tumhare chart jaisa hai. Subah upar, shaam ko neeche.",
+      "Promotion mile toh phool le jana. Na mile toh bhi le jana."
+    ],
+    "rain": [
+      "Barish mein gajra jyada khilta hai. Phool bhi bheegte hain, tum bhi.",
+      "Chhatri hai? Phool le jao, mood apne aap sahi ho jayega."
+    ],
+    "festival": [
+      "Tyohaar hai, gajra lo gajra! Lantern ke neeche photo achhi aayegi.",
+      "Marigold ka rate aaj upar circuit pe hai. Phir bhi tumhare liye discount."
+    ]
+  },
+  "dabbawala": {
+    "name": "Dabbawala Dada",
+    "role": "Tiffin express",
+    "lines": [
+      "Side do, side do! Mera tiffin kabhi late nahi hota. Tumhara trade?",
+      "Hamari delivery accuracy aisi hai ki analyst bhi sharma jaye.",
+      "Subah ghar ka khana, dopahar tower ke andar. Yahi best portfolio hai."
+    ],
+    "rain": [
+      "Baarish ho ya baadh, tiffin time pe. Bas chhatri mat poochna.",
+      "Local band hai? Koi baat nahi, mere paas cycle hai.",
+      "Paani mein chalte chalte bhi delivery accuracy 99.9 percent."
+    ],
+    "festival": [
+      "Festival mein bhi tiffin time pe. Mithai extra daal di hai.",
+      "Lantern dekh ke raasta mat bhoolna, seedha chalo."
+    ]
+  },
+  "constable": {
+    "name": "Traffic Mama",
+    "role": "Traffic constable",
+    "lines": [
+      "Road mat cross karna, signal ka matlab signal hota hai.",
+      "Market mein circuit breaker hota hai. Road pe meri seeti hoti hai.",
+      "Tower jana hai? Seedha chalo, phir dil se left."
+    ],
+    "rain": [
+      "Signal band, local band, mera seeti bhi geela. Sambhal ke chalo.",
+      "Waterlogging yahan ka festival hai. Gaddhe se bachke."
+    ],
+    "festival": [
+      "Bheed hai, seeti taiyaar hai. Lanterns dekho, par road pe nahi.",
+      "Festival mein challan nahi, bas muskurahat. Par road mat cross karna."
+    ]
+  },
+  "cafeCook1": {
+    "name": "Annapurna Aunty",
+    "role": "Brunch Court chef",
+    "lines": [
+      "Beta, khana khaya? Pehle khao, phir kaam.",
+      "Dosa 3 minute mein banta hai, quarterly target 3 mahine mein. Priorities.",
+      "Sambar mein mera secret ingredient: dhairya."
+    ]
+  },
+  "cafeDiner1": {
+    "name": "Hungry Intern",
+    "role": "Lunch break",
+    "lines": [
+      "Maine teen counter try kiye aur teeno ko 5 star diya.",
+      "Meeting 1 baje hai. Lunch ka rating abhi se 10 out of 10.",
+      "Pata hai, chaat ke baad productivity badhti hai. Study pending."
+    ]
+  },
+  "cafeCook2": {
+    "name": "Thali Dada",
+    "role": "Thali Terrace cook",
+    "lines": [
+      "Thali complete hai jab tak plate se awaaz na aaye: 'aur do'.",
+      "Roti gol hai ya nahi, swaad pe koi circuit breaker nahi.",
+      "Mithai counter se door raho, warna portfolio bhaari ho jayega."
+    ]
+  },
+  "cafeDiner2": {
+    "name": "Analyst on Break",
+    "role": "Lunch break",
+    "lines": [
+      "Excel band, thali on. Yahi work-life balance hai.",
+      "Maine chai ke saath chart dekha. Chart bhi sahi lagne laga.",
+      "Aaj ka lunch: roll plus jalebi. Asset allocation done."
+    ]
+  }
+}

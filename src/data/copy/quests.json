@@ -1,0 +1,91 @@
+{
+  "chai": {
+    "title": "Cutting chai for Raju",
+    "offer": [
+      "Arre tum cafeteria jaate ho na? Ek cutting chai le aao wahan ke Chai Point se. Garam hi laana, thanda mat.",
+      "Mera chai ka kettle aaj hadtaal pe hai. Cafeteria ke Chai Point se ek chai la do, inaam milega."
+    ],
+    "hint": [
+      "Chai abhi tak nahi aayi? Cafeteria ka Chai Point, tower mein. Lift lo.",
+      "Raju intezaar kar raha hai. Chai Point pe SIP karo, chai pack ho jayegi."
+    ],
+    "ready": ["Wah! Garam chai. Yeh lo, mera purana steel ka glass. Tumhara."],
+    "accept": "Chai la dunga",
+    "hand": "Chai do",
+    "start": "Quest mila: Raju ke liye cutting chai.",
+    "done": "Quest poora: steel glass mila!",
+    "fetch": "Chai Point se cutting chai lao, phir Raju ko do.",
+    "deliver": "Raju ko garam chai pahunchao."
+  },
+  "tiffin": {
+    "title": "Tiffin for the analyst",
+    "offer": [
+      "Ek tiffin pahunchana hai Thali Terrace ke Analyst on Break ko. Brunch Court ke South Indian Tiffin counter se uthao.",
+      "Aaj mera ek delivery chhut gaya. Brunch Court se tiffin lo, Thali Terrace pe analyst ko do. Time pe!"
+    ],
+    "hint": [
+      "Tiffin Brunch Court ke South Indian counter pe milega. Phir Thali Terrace pe analyst ke paas.",
+      "Tiffin ka time ho gaya. Counter se uthao aur analyst ko do."
+    ],
+    "ready": ["Mera tiffin! Finally. Yeh lo, tiffin box ka ek mini souvenir."],
+    "accept": "Delivery meri",
+    "hand": "Tiffin do",
+    "start": "Quest mila: tiffin ki delivery.",
+    "done": "Quest poora: tiffin box mila!",
+    "fetch": "Brunch Court ke South Indian Tiffin counter se tiffin lo.",
+    "deliver": "Tiffin Thali Terrace ke Analyst on Break ko do."
+  },
+  "whistle": {
+    "title": "The constable's whistle",
+    "offer": [
+      "Meri seeti kho gayi hai. Bus stop ke aas paas gir gayi hogi. Dhoondh do, inaam pakka.",
+      "Seeti ke bina traffic mera bol nahi sunti. Bus stop ke paas dekho."
+    ],
+    "hint": [
+      "Seeti bus stop ke paas hogi. Zameen pe chamakti cheez dekho.",
+      "Abhi tak seeti nahi mili? Bus stop ki taraf jao."
+    ],
+    "ready": ["Meri seeti! Ab traffic phir meri baat sunegi. Yeh lo, tum ko ek seeti kaafi."],
+    "accept": "Dhoond lunga",
+    "hand": "Seeti do",
+    "start": "Quest mila: constable ki seeti dhoondho.",
+    "done": "Quest poora: seeti mili!",
+    "fetch": "Bus stop ke paas constable ki seeti dhoondho.",
+    "deliver": "Seeti constable ko wapas do.",
+    "spot": "Seeti",
+    "spotVerb": "UTHAO",
+    "found": "Seeti mil gayi! Ab constable ko do."
+  },
+  "items": {
+    "chai": "cutting chai",
+    "tiffin": "tiffin",
+    "whistle": "seeti"
+  },
+  "collectibles": {
+    "steelGlass": {
+      "name": "Steel glass",
+      "desc": "Raju ka purana chai ka glass."
+    },
+    "tiffinBox": {
+      "name": "Tiffin box",
+      "desc": "Dabbawala ki delivery ka souvenir."
+    },
+    "whistle": {
+      "name": "Constable's whistle",
+      "desc": "Seeti, jo ab sirf tumhari hai."
+    }
+  },
+  "order": {
+    "pack": "Pack ho gaya: {item}. Ab {who} ko pahunchao.",
+    "count": "Aaj {n} order",
+    "claim": "Ab ise le jao"
+  },
+  "people": {
+    "chai": "Raju",
+    "tiffin": "Analyst on Break",
+    "whistle": "constable"
+  },
+  "tracker": {
+    "label": "Quest"
+  }
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "r1",
+    "real": true
+  },
+  {
+    "id": "r2",
+    "real": true
+  },
+  {
+    "id": "r3",
+    "real": true
+  },
+  {
+    "id": "r4",
+    "real": true
+  },
+  {
+    "id": "r5",
+    "real": true
+  },
+  {
+    "id": "r6",
+    "real": true
+  },
+  {
+    "id": "r7",
+    "real": true
+  },
+  {
+    "id": "r8",
+    "real": true
+  },
+  {
+    "id": "f1",
+    "real": false
+  },
+  {
+    "id": "f2",
+    "real": false
+  },
+  {
+    "id": "f3",
+    "real": false
+  },
+  {
+    "id": "f4",
+    "real": false
+  },
+  {
+    "id": "f5",
+    "real": false
+  },
+  {
+    "id": "f6",
+    "real": false
+  },
+  {
+    "id": "f7",
+    "real": false
+  },
+  {
+    "id": "f8",
+    "real": false
+  }
+]

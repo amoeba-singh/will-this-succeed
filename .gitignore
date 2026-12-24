@@ -1,0 +1,12 @@
+node_modules
+dist
+coverage
+.vercel
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+
+# Local-only: the real brand words to block. Never commit this to a public repo.
+scripts/brand-denylist.txt

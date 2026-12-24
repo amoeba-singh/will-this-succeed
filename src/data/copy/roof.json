@@ -1,0 +1,71 @@
+{
+  "verbs": { "read": "READ", "ring": "RING", "open": "OPEN", "view": "VIEW", "look": "LOOK" },
+  "labels": {
+    "plaque": "Plaque",
+    "private": "Private plaque",
+    "bell": "Closing Bell",
+    "capsule": "Time capsule",
+    "awards": "Awards wall",
+    "telescope": "Telescope"
+  },
+  "toolbar": {
+    "constellation": "Constellation",
+    "awards": "Awards",
+    "capsule": "Time capsule",
+    "search": "Find a friend",
+    "bell": "Closing Bell"
+  },
+  "card": {
+    "private": "Private",
+    "privateNote": "This batchmate has chosen to stay private. Their plaque is still part of the roof.",
+    "memory": "Favourite memory",
+    "award": "Award",
+    "noMemory": "No memory shared yet.",
+    "close": "Close",
+    "back": "Back"
+  },
+  "constellation": {
+    "title": "Our constellation",
+    "hint": "Each star is one of us. Each cluster is a pod. Pick a star.",
+    "close": "Close",
+    "star": "{name}, {pod}"
+  },
+  "awards": {
+    "title": "Awards wall",
+    "intro": "Fun awards, no trophies, only bragging rights.",
+    "empty": "No awards yet.",
+    "close": "Close"
+  },
+  "capsule": {
+    "title": "Time capsule",
+    "intro": "Write a note to the batch, or to yourself. It stays on this device and opens on 1 January 2031.",
+    "placeholder": "Dear us, five years later...",
+    "seal": "Seal it",
+    "sealed": "Sealed. Come back on 1 January 2031.",
+    "days": "{n} days to go",
+    "open": "It is time. Here is what you wrote:",
+    "export": "Download a copy",
+    "exportHeader": "A note from Next Station: Goregaon",
+    "count": "{n} / {max}",
+    "close": "Close"
+  },
+  "search": {
+    "title": "Find a friend",
+    "placeholder": "Type a name",
+    "none": "Nobody by that name. Some friends keep their plaque private.",
+    "hint": "Pick a name and you will be walked to their plaque.",
+    "close": "Close"
+  },
+  "finale": {
+    "title": "The Closing Bell",
+    "lines": [
+      "Ding. Ding. Ding.",
+      "The market is closed, but we are not.",
+      "Thirty-two of us walked in as strangers with a ticker each.",
+      "We leave with stamps, scars and a group chat that never sleeps.",
+      "Next station: wherever we go from here."
+    ],
+    "again": "Ring again",
+    "close": "Done"
+  }
+}

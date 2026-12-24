@@ -1,0 +1,315 @@
+/*
+ * Responsive layer. Loaded last so it can tune every screen for phones, tablets and big monitors.
+ * Breakpoints: phone <= 640px wide, short (landscape phone) <= 520px tall, tablet 641-1100px,
+ * large >= 1800px.
+ */
+
+/* Notches and home bars. */
+.hud-root,
+.touch-stick,
+.touch-buttons {
+  --safe-l: env(safe-area-inset-left, 0px);
+  --safe-r: env(safe-area-inset-right, 0px);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-t: env(safe-area-inset-top, 0px);
+}
+
+.hud-top {
+  padding-top: calc(var(--sp-3) + var(--safe-t, 0px));
+  padding-left: calc(var(--sp-4) + var(--safe-l, 0px));
+  padding-right: calc(var(--sp-4) + var(--safe-r, 0px));
+}
+
+.touch-stick {
+  left: calc(var(--sp-5) + var(--safe-l, 0px));
+  bottom: calc(var(--sp-5) + var(--safe-b, 0px));
+}
+
+.touch-buttons {
+  right: calc(var(--sp-5) + var(--safe-r, 0px));
+  bottom: calc(var(--sp-5) + var(--safe-b, 0px));
+}
+
+/* Big monitors: scale everything up a little so text stays readable. */
+@media (min-width: 1800px) {
+  html {
+    font-size: 18px;
+  }
+}
+
+@media (min-width: 2500px) {
+  html {
+    font-size: 21px;
+  }
+}
+
+/* Tablets: bigger touch targets, controls a touch larger. */
+@media (min-width: 641px) and (max-width: 1100px) {
+  .touch-stick {
+    width: 11rem;
+    height: 11rem;
+  }
+
+  .touch-btn {
+    min-height: 3.4rem;
+  }
+
+  .hud-brand small {
+    display: none;
+  }
+}
+
+/* Phones. */
+@media (max-width: 640px) {
+  .hud-top {
+    flex-wrap: wrap;
+    gap: var(--sp-2);
+    padding-top: calc(var(--sp-2) + var(--safe-t, 0px));
+  }
+
+  .hud-brand {
+    display: none;
+  }
+
+  .hud-centre {
+    order: 1;
+    flex: 1 1 100%;
+    justify-content: center;
+    padding: var(--sp-1) var(--sp-3);
+  }
+
+  .hud-actions {
+    order: 0;
+    flex: 1 1 100%;
+    justify-content: space-between;
+  }
+
+  .hud-button {
+    flex: 1;
+    justify-content: center;
+    padding: var(--sp-2);
+  }
+
+  .hud-button kbd {
+    display: none;
+  }
+
+  .hud-tip,
+  .tower-banner {
+    display: none;
+  }
+
+  .hud-quest,
+  .touch-ui .hud-quest {
+    top: 9.4rem;
+    left: var(--sp-3);
+    max-width: 62vw;
+  }
+
+  .toasts,
+  .touch-ui .toasts {
+    top: 6.6rem;
+    right: var(--sp-3);
+    left: var(--sp-3);
+    align-items: center;
+  }
+
+  .touch-ui .minimap,
+  .touch-ui .minimap-fold {
+    top: 6.6rem;
+  }
+
+  .touch-ui .minimap {
+    padding: var(--sp-1);
+  }
+
+  .touch-ui .minimap svg {
+    width: 7rem;
+    height: auto;
+  }
+
+  .touch-stick {
+    width: 8rem;
+    height: 8rem;
+  }
+
+  .touch-knob {
+    width: 3rem;
+    height: 3rem;
+  }
+
+  .touch-btn {
+    min-width: 4.6rem;
+    padding: var(--sp-2) var(--sp-3);
+  }
+
+  .npc-dialog {
+    bottom: calc(var(--sp-3) + var(--safe-b, 0px));
+    width: 94vw;
+  }
+
+  .minimap,
+  .minimap-fold {
+    left: var(--sp-3);
+    bottom: var(--sp-3);
+  }
+
+  /* Panels fill the width and scroll rather than spill. */
+  .passport,
+  .help-panel,
+  .lift-panel,
+  .roof-panel {
+    width: 96vw;
+    max-height: 92dvh;
+    padding: var(--sp-3);
+    overflow-y: auto;
+  }
+
+  .passport-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--sp-1);
+  }
+
+  .roof-toolbar {
+    top: 6.6rem;
+    right: var(--sp-3);
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    max-width: 70vw;
+  }
+
+  /* Avatar builder: preview on top, controls in a bottom sheet. */
+  .avatar-ui {
+    align-items: flex-end;
+    padding: var(--sp-3);
+  }
+
+  .avatar-back {
+    left: var(--sp-3);
+  }
+
+  .avatar-panel {
+    width: 100%;
+    max-height: 58dvh;
+    margin-top: 0;
+    overflow-y: auto;
+  }
+
+  .avatar-title {
+    font-size: var(--fs-xl);
+  }
+
+  .photo-bar {
+    bottom: calc(var(--sp-3) + var(--safe-b, 0px));
+  }
+}
+
+/* Landscape phones and any short window: everything must fit the height. */
+@media (max-height: 520px) {
+  .hud-top {
+    padding-top: calc(var(--sp-1) + var(--safe-t, 0px));
+  }
+
+  .hud-brand small {
+    display: none;
+  }
+
+  .hud-tip,
+  .tower-banner {
+    display: none;
+  }
+
+  .hud-quest,
+  .touch-ui .hud-quest,
+  .toasts,
+  .roof-toolbar {
+    top: 3.2rem;
+  }
+
+  .touch-ui .minimap,
+  .touch-ui .minimap-fold {
+    top: 3.2rem;
+  }
+
+  .touch-ui .minimap svg {
+    width: 6rem;
+    height: auto;
+  }
+
+  .touch-stick {
+    width: 7.5rem;
+    height: 7.5rem;
+    bottom: calc(var(--sp-3) + var(--safe-b, 0px));
+  }
+
+  .touch-buttons {
+    bottom: calc(var(--sp-3) + var(--safe-b, 0px));
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .touch-interact {
+    min-height: 3rem;
+  }
+
+  .npc-dialog {
+    bottom: var(--sp-2);
+    width: min(34rem, 56vw);
+    padding: var(--sp-2) var(--sp-3);
+  }
+
+  .passport,
+  .help-panel,
+  .lift-panel,
+  .roof-panel,
+  .quiz-panel,
+  .activity-host > * {
+    max-height: 94dvh;
+    overflow-y: auto;
+  }
+
+  .avatar-panel {
+    max-height: 86dvh;
+    overflow-y: auto;
+  }
+
+  .mobile-card {
+    max-height: 92dvh;
+    overflow-y: auto;
+  }
+}
+
+/* Anything that scrolls should not drag the page behind it. */
+.passport,
+.help-panel,
+.lift-panel,
+.roof-panel,
+.activity-host > *,
+.avatar-panel {
+  overscroll-behavior: contain;
+}
+
+/* Keyboard hints mean nothing on a touch screen, and they sit where the thumbs go. */
+.touch-ui .district-controls,
+.touch-ui .hud-tip {
+  display: none;
+}
+
+/* Landscape phones: the brand would run into the centre chip. */
+@media (max-height: 520px) {
+  .hud-brand {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .district-goal {
+    top: 6.6rem;
+  }
+}
+
+/* No keyboard on touch: hide the key letters shown on buttons. */
+.touch-ui kbd {
+  display: none;
+}

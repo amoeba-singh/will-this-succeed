@@ -1,0 +1,965 @@
+[
+  {
+    "id": "basics-01",
+    "round": "basics",
+    "difficulty": 1,
+    "text": "What does a \"bull market\" mean?",
+    "options": [
+      "Prices are falling broadly",
+      "Prices are rising broadly",
+      "The market is closed for a festival",
+      "Only large investors may trade"
+    ],
+    "answerIndex": 1,
+    "explanation": "A bull market is a sustained rise in prices; bulls thrust their horns upward.",
+    "wrongLine": "Bhai, bull ka matlab gussa nahi hota.",
+    "tags": ["basics"],
+    "verified": false
+  },
+  {
+    "id": "basics-02",
+    "round": "basics",
+    "difficulty": 1,
+    "text": "A share of stock represents:",
+    "options": [
+      "A small piece of ownership in a company",
+      "A loan you gave the company",
+      "A fixed deposit with a bank",
+      "A government guarantee"
+    ],
+    "answerIndex": 0,
+    "explanation": "Shareholders own a slice of the company and share in its profits and losses.",
+    "wrongLine": "Tumne company ko loan nahi diya, hissa kharida hai.",
+    "tags": ["basics"],
+    "verified": false
+  },
+  {
+    "id": "basics-03",
+    "round": "basics",
+    "difficulty": 1,
+    "text": "A dividend is:",
+    "options": [
+      "A fee your broker charges",
+      "A tax on trading profits",
+      "Interest on a home loan",
+      "A share of company profits paid to shareholders"
+    ],
+    "answerIndex": 3,
+    "explanation": "Companies may pay part of their profit to shareholders as a dividend.",
+    "wrongLine": "Dividend broker ka charge nahi, tumhara bonus hai.",
+    "tags": ["basics"],
+    "verified": false
+  },
+  {
+    "id": "basics-04",
+    "round": "basics",
+    "difficulty": 1,
+    "text": "Diversification means:",
+    "options": [
+      "Putting everything into one stock",
+      "Selling everything before a holiday",
+      "Spreading money across different investments",
+      "Buying only what your friend buys"
+    ],
+    "answerIndex": 2,
+    "explanation": "Different assets move differently, so spreading reduces the damage from any single one.",
+    "wrongLine": "Saare ande ek tokri mein? Wahi to galti hai.",
+    "tags": ["basics", "risk"],
+    "verified": false
+  },
+  {
+    "id": "basics-05",
+    "round": "basics",
+    "difficulty": 1,
+    "text": "Inflation is:",
+    "options": [
+      "A fall in the stock market",
+      "A general rise in prices over time",
+      "A rise in your salary",
+      "A type of bond"
+    ],
+    "answerIndex": 1,
+    "explanation": "Inflation reduces what each rupee can buy.",
+    "wrongLine": "Chai ka daam badhna hi inflation hai, boss.",
+    "tags": ["basics"],
+    "verified": false
+  },
+  {
+    "id": "basics-06",
+    "round": "basics",
+    "difficulty": 2,
+    "text": "The P/E ratio compares a share's price with:",
+    "options": [
+      "The company's earnings per share",
+      "The company's number of employees",
+      "The office rent",
+      "The CEO's salary"
+    ],
+    "answerIndex": 0,
+    "explanation": "P/E = price divided by earnings per share; it shows how much investors pay per rupee of profit.",
+    "wrongLine": "P/E ka P/E 'Price' hai, 'Party' nahi.",
+    "tags": ["basics", "valuation"],
+    "verified": false
+  },
+  {
+    "id": "basics-07",
+    "round": "basics",
+    "difficulty": 2,
+    "text": "A stop-loss order is meant to:",
+    "options": [
+      "Stop the stock from ever falling",
+      "Buy more when the price rises",
+      "Close the exchange early",
+      "Sell automatically if the price falls to a level you set"
+    ],
+    "answerIndex": 3,
+    "explanation": "It limits a loss by triggering a sale at your chosen price.",
+    "wrongLine": "Stop-loss se stock nahi rukta, sirf tumhara nuksaan rukta hai.",
+    "tags": ["basics", "risk"],
+    "verified": false
+  },
+  {
+    "id": "basics-08",
+    "round": "basics",
+    "difficulty": 2,
+    "text": "In short selling, a trader profits when the price:",
+    "options": ["Rises", "Stays exactly flat", "Falls", "Is announced on TV"],
+    "answerIndex": 2,
+    "explanation": "A short seller sells first and aims to buy back cheaper later.",
+    "wrongLine": "Ulta socho. Short seller ko girna pasand hai.",
+    "tags": ["basics"],
+    "verified": false
+  },
+  {
+    "id": "basics-09",
+    "round": "basics",
+    "difficulty": 1,
+    "text": "Compound interest means earning interest on:",
+    "options": [
+      "Only your original money",
+      "Both your original money and past interest",
+      "Only the last month's deposit",
+      "Nothing, it is a myth"
+    ],
+    "answerIndex": 1,
+    "explanation": "Interest on interest makes growth accelerate over time.",
+    "wrongLine": "Interest pe interest. Magic nahi, maths hai.",
+    "tags": ["basics"],
+    "verified": false
+  },
+  {
+    "id": "basics-10",
+    "round": "basics",
+    "difficulty": 1,
+    "text": "A bond is best described as:",
+    "options": [
+      "A loan you give to a government or company",
+      "Part ownership of a company",
+      "A type of gold coin",
+      "A broker's commission"
+    ],
+    "answerIndex": 0,
+    "explanation": "Bond holders lend money and receive interest, then get the principal back at maturity.",
+    "wrongLine": "Bond mein tum bank ban jaate ho, owner nahi.",
+    "tags": ["basics"],
+    "verified": false
+  },
+  {
+    "id": "basics-11",
+    "round": "basics",
+    "difficulty": 2,
+    "text": "Liquidity describes how easily you can:",
+    "options": [
+      "Pay your taxes online",
+      "Open a bank account",
+      "Find a parking spot",
+      "Turn an asset into cash without a big price drop"
+    ],
+    "answerIndex": 3,
+    "explanation": "Highly liquid assets sell quickly at fair prices.",
+    "wrongLine": "Flat bechna aur chai bechna, dono ki liquidity alag hai.",
+    "tags": ["basics"],
+    "verified": false
+  },
+  {
+    "id": "basics-12",
+    "round": "basics",
+    "difficulty": 1,
+    "text": "A mutual fund:",
+    "options": [
+      "Is a fund only mutual friends can join",
+      "Guarantees fixed returns",
+      "Pools money from many people and invests it professionally",
+      "Is the same as a savings account"
+    ],
+    "answerIndex": 2,
+    "explanation": "A fund manager invests the pooled money in line with the fund's objective.",
+    "wrongLine": "Mutual ka matlab dosti nahi, pooling hai.",
+    "tags": ["basics"],
+    "verified": false
+  },
+  {
+    "id": "basics-13",
+    "round": "basics",
+    "difficulty": 2,
+    "text": "An ETF is a fund that:",
+    "options": [
+      "Can only be bought at a bank counter",
+      "Trades on an exchange like a stock",
+      "Never changes in price",
+      "Invests only in real estate"
+    ],
+    "answerIndex": 1,
+    "explanation": "ETFs list on exchanges and trade throughout the day.",
+    "wrongLine": "ETF ka E 'Exchange' hai, 'Excel' nahi.",
+    "tags": ["basics"],
+    "verified": false
+  },
+  {
+    "id": "basics-14",
+    "round": "basics",
+    "difficulty": 1,
+    "text": "A stock market index such as the Nifty:",
+    "options": [
+      "Tracks the performance of a basket of stocks",
+      "Is a single company's share",
+      "Guarantees profit",
+      "Is a government department"
+    ],
+    "answerIndex": 0,
+    "explanation": "An index summarises how a group of stocks is doing as one number.",
+    "wrongLine": "Index ek company nahi, ek tokri hai.",
+    "tags": ["basics"],
+    "verified": false
+  },
+  {
+    "id": "basics-15",
+    "round": "basics",
+    "difficulty": 2,
+    "text": "Market capitalisation equals:",
+    "options": [
+      "Total debt of the company",
+      "Yearly profit divided by revenue",
+      "The number of branches",
+      "Share price multiplied by number of shares"
+    ],
+    "answerIndex": 3,
+    "explanation": "Market cap is the market's total value of a company's equity.",
+    "wrongLine": "Price aur shares ka gunaa karo. Simple.",
+    "tags": ["basics", "valuation"],
+    "verified": false
+  },
+  {
+    "id": "basics-16",
+    "round": "basics",
+    "difficulty": 2,
+    "text": "Volatility measures:",
+    "options": [
+      "How loud the trading floor is",
+      "How many shares exist",
+      "How much and how fast prices swing",
+      "How old a company is"
+    ],
+    "answerIndex": 2,
+    "explanation": "High volatility means larger and quicker price moves in both directions.",
+    "wrongLine": "Volatility ka matlab shor nahi, jhoola hai.",
+    "tags": ["basics", "risk"],
+    "verified": false
+  },
+  {
+    "id": "indian-01",
+    "round": "indian",
+    "difficulty": 2,
+    "text": "The BSE was established in which year?",
+    "options": ["1947", "1875", "1992", "2001"],
+    "answerIndex": 1,
+    "explanation": "BSE traces its origins to 1875 and is often described as Asia's oldest stock exchange.",
+    "wrongLine": "1875. Aazadi se bhi purana.",
+    "tags": ["india", "history"],
+    "verified": false
+  },
+  {
+    "id": "indian-02",
+    "round": "indian",
+    "difficulty": 3,
+    "text": "The NSE began trading in equities in:",
+    "options": ["1994", "1975", "1985", "2005"],
+    "answerIndex": 0,
+    "explanation": "The NSE was set up in 1992 and began equity trading in 1994.",
+    "wrongLine": "NSE jawan hai, 90s ka bachcha.",
+    "tags": ["india", "history"],
+    "verified": false
+  },
+  {
+    "id": "indian-03",
+    "round": "indian",
+    "difficulty": 1,
+    "text": "How many companies are in the Sensex?",
+    "options": ["20", "50", "100", "30"],
+    "answerIndex": 3,
+    "explanation": "The BSE Sensex tracks 30 large, well-established companies.",
+    "wrongLine": "Sensex = 30. 50 to Nifty hai.",
+    "tags": ["india"],
+    "verified": false
+  },
+  {
+    "id": "indian-04",
+    "round": "indian",
+    "difficulty": 2,
+    "text": "The Nifty 50 index is run by:",
+    "options": ["The BSE", "The RBI", "The NSE", "The Finance Ministry"],
+    "answerIndex": 2,
+    "explanation": "Nifty 50 is the NSE's benchmark index of 50 large companies.",
+    "wrongLine": "Nifty NSE ka bachcha hai, BSE ka nahi.",
+    "tags": ["india"],
+    "verified": false
+  },
+  {
+    "id": "indian-05",
+    "round": "indian",
+    "difficulty": 1,
+    "text": "Which body regulates India's securities market?",
+    "options": ["RBI", "SEBI", "IRDAI", "NPCI"],
+    "answerIndex": 1,
+    "explanation": "SEBI protects investors and regulates the securities market.",
+    "wrongLine": "RBI banks dekhta hai, markets SEBI.",
+    "tags": ["india", "regulators"],
+    "verified": false
+  },
+  {
+    "id": "indian-06",
+    "round": "indian",
+    "difficulty": 2,
+    "text": "The repo rate in India is decided by:",
+    "options": [
+      "The RBI's Monetary Policy Committee",
+      "The Prime Minister's office",
+      "The NSE board",
+      "Your local banker"
+    ],
+    "answerIndex": 0,
+    "explanation": "The MPC sets the policy repo rate to manage inflation and growth.",
+    "wrongLine": "Repo rate tumhare banker ne nahi, MPC ne decide kiya.",
+    "tags": ["india", "rbi"],
+    "verified": false
+  },
+  {
+    "id": "indian-07",
+    "round": "indian",
+    "difficulty": 1,
+    "text": "Normal equity trading hours on Indian exchanges are:",
+    "options": [
+      "8:00 am to 2:00 pm",
+      "10:00 am to 6:00 pm",
+      "24 hours, all week",
+      "9:15 am to 3:30 pm"
+    ],
+    "answerIndex": 3,
+    "explanation": "The regular session opens at 9:15 am and closes at 3:30 pm on weekdays.",
+    "wrongLine": "9:15 pe khulta hai. Alarm 9:14 pe lagao.",
+    "tags": ["india"],
+    "verified": false
+  },
+  {
+    "id": "indian-08",
+    "round": "indian",
+    "difficulty": 1,
+    "text": "Indian stock exchanges have long been associated with which street in Mumbai?",
+    "options": ["Marine Drive", "Linking Road", "Dalal Street", "Carter Road"],
+    "answerIndex": 2,
+    "explanation": "Dalal Street, near the BSE building, is shorthand for the Indian market.",
+    "wrongLine": "Dalal Street. Marine Drive sirf chai ke liye.",
+    "tags": ["india"],
+    "verified": false
+  },
+  {
+    "id": "indian-09",
+    "round": "indian",
+    "difficulty": 2,
+    "text": "India's Union Budget is presented on:",
+    "options": ["1 April", "1 February", "15 August", "31 December"],
+    "answerIndex": 1,
+    "explanation": "Since 2017 the Union Budget has been presented on 1 February.",
+    "wrongLine": "1 April financial year shuru hota hai, budget nahi.",
+    "tags": ["india"],
+    "verified": false
+  },
+  {
+    "id": "indian-10",
+    "round": "indian",
+    "difficulty": 1,
+    "text": "Special \"Muhurat trading\" sessions are held on which festival?",
+    "options": ["Diwali", "Holi", "Eid", "Independence Day"],
+    "answerIndex": 0,
+    "explanation": "Exchanges hold a short symbolic session on Diwali evening for the new Samvat year.",
+    "wrongLine": "Muhurat Diwali pe hota hai. Rangon se bachke.",
+    "tags": ["india", "culture"],
+    "verified": false
+  },
+  {
+    "id": "indian-11",
+    "round": "indian",
+    "difficulty": 3,
+    "text": "Equity trades in India settle on a:",
+    "options": ["T+5 cycle", "T+30 cycle", "Same minute", "T+1 cycle"],
+    "answerIndex": 3,
+    "explanation": "India moved to T+1 settlement, with full rollout completing in January 2023.",
+    "wrongLine": "T+1. Kal tak paisa, parso nahi.",
+    "tags": ["india"],
+    "verified": false
+  },
+  {
+    "id": "indian-12",
+    "round": "indian",
+    "difficulty": 2,
+    "text": "UPI was launched by:",
+    "options": ["SEBI", "BSE", "NPCI", "IRDAI"],
+    "answerIndex": 2,
+    "explanation": "The National Payments Corporation of India launched UPI in 2016.",
+    "wrongLine": "UPI NPCI ne banaya, SEBI ne nahi.",
+    "tags": ["india", "payments"],
+    "verified": false
+  },
+  {
+    "id": "indian-13",
+    "round": "indian",
+    "difficulty": 3,
+    "text": "The RBI began operations in:",
+    "options": ["1947", "1935", "1969", "1991"],
+    "answerIndex": 1,
+    "explanation": "The Reserve Bank of India started working on 1 April 1935.",
+    "wrongLine": "1935. Aazadi se pehle ka senior.",
+    "tags": ["india", "history"],
+    "verified": false
+  },
+  {
+    "id": "indian-14",
+    "round": "indian",
+    "difficulty": 1,
+    "text": "A demat account holds your shares in:",
+    "options": [
+      "Electronic form",
+      "Paper certificates in a locker",
+      "Gold coins",
+      "A cloud kitchen"
+    ],
+    "answerIndex": 0,
+    "explanation": "Dematerialised shares are held electronically with a depository.",
+    "wrongLine": "Demat = dematerialised, yaani kaagaz nahi.",
+    "tags": ["india"],
+    "verified": false
+  },
+  {
+    "id": "indian-15",
+    "round": "indian",
+    "difficulty": 2,
+    "text": "GST was introduced in India in:",
+    "options": ["2005", "2010", "2022", "2017"],
+    "answerIndex": 3,
+    "explanation": "The Goods and Services Tax rolled out on 1 July 2017.",
+    "wrongLine": "GST 2017 mein aaya. Bill aaj bhi samajh nahi aata.",
+    "tags": ["india"],
+    "verified": false
+  },
+  {
+    "id": "indian-16",
+    "round": "indian",
+    "difficulty": 3,
+    "text": "The rupee symbol was officially adopted in:",
+    "options": ["1947", "1991", "2010", "2020"],
+    "answerIndex": 2,
+    "explanation": "The ₹ symbol was selected and adopted in 2010.",
+    "wrongLine": "₹ 2010 mein aaya. Tab tak 'Rs.' likhte the.",
+    "tags": ["india", "history"],
+    "verified": false
+  },
+  {
+    "id": "rapid-01",
+    "round": "rapid",
+    "difficulty": 1,
+    "text": "Buy low, sell ___.",
+    "options": ["high", "higher than your friend", "on Mondays", "never"],
+    "answerIndex": 0,
+    "explanation": "The whole idea, in two words.",
+    "wrongLine": "Easy tha yaar.",
+    "tags": ["rapid"],
+    "verified": false
+  },
+  {
+    "id": "rapid-02",
+    "round": "rapid",
+    "difficulty": 1,
+    "text": "The opposite of a bull is a:",
+    "options": ["bee", "bat", "bird", "bear"],
+    "answerIndex": 3,
+    "explanation": "Bears swipe downward; bulls thrust upward.",
+    "wrongLine": "Bear. Winnie the Pooh nahi.",
+    "tags": ["rapid"],
+    "verified": false
+  },
+  {
+    "id": "rapid-03",
+    "round": "rapid",
+    "difficulty": 1,
+    "text": "IPO stands for Initial ___ Offering.",
+    "options": ["Private", "Popular", "Public", "Profit"],
+    "answerIndex": 2,
+    "explanation": "A company offers shares to the public for the first time.",
+    "wrongLine": "Public. Private hota to IPO kyun kehte.",
+    "tags": ["rapid"],
+    "verified": false
+  },
+  {
+    "id": "rapid-04",
+    "round": "rapid",
+    "difficulty": 1,
+    "text": "Which is usually riskier?",
+    "options": [
+      "A bank fixed deposit",
+      "Equity shares",
+      "A government savings bond",
+      "A recurring deposit"
+    ],
+    "answerIndex": 1,
+    "explanation": "Shares can rise or fall; deposits promise a rate.",
+    "wrongLine": "FD se zyada risk shares mein hai.",
+    "tags": ["rapid", "risk"],
+    "verified": false
+  },
+  {
+    "id": "rapid-05",
+    "round": "rapid",
+    "difficulty": 1,
+    "text": "A portfolio is:",
+    "options": [
+      "A collection of your investments",
+      "A type of briefcase",
+      "A stock exchange",
+      "A tax form"
+    ],
+    "answerIndex": 0,
+    "explanation": "Your portfolio is everything you hold.",
+    "wrongLine": "Portfolio bag nahi hai, boss.",
+    "tags": ["rapid"],
+    "verified": false
+  },
+  {
+    "id": "rapid-06",
+    "round": "rapid",
+    "difficulty": 2,
+    "text": "Gold is often called a ___ asset.",
+    "options": ["high-speed", "one-way", "weekend", "safe-haven"],
+    "answerIndex": 3,
+    "explanation": "People buy gold when they feel nervous about other assets.",
+    "wrongLine": "Gold safe-haven hai, ghar ka nahi.",
+    "tags": ["rapid"],
+    "verified": false
+  },
+  {
+    "id": "rapid-07",
+    "round": "rapid",
+    "difficulty": 1,
+    "text": "SIP stands for Systematic ___ Plan.",
+    "options": ["Insurance", "Inflation", "Investment", "Interest"],
+    "answerIndex": 2,
+    "explanation": "You invest a fixed amount at regular intervals.",
+    "wrongLine": "Investment. Insurance alag topic hai.",
+    "tags": ["rapid"],
+    "verified": false
+  },
+  {
+    "id": "rapid-08",
+    "round": "rapid",
+    "difficulty": 1,
+    "text": "A green candle on a chart usually means the price closed:",
+    "options": [
+      "Lower than it opened",
+      "Higher than it opened",
+      "Exactly where it opened",
+      "Nowhere, market holiday"
+    ],
+    "answerIndex": 1,
+    "explanation": "Green or hollow candles generally show a rise over the period.",
+    "wrongLine": "Green = upar. Red = neeche. Traffic nahi hai.",
+    "tags": ["rapid", "charts"],
+    "verified": false
+  },
+  {
+    "id": "rapid-09",
+    "round": "rapid",
+    "difficulty": 2,
+    "text": "NAV is a term used for:",
+    "options": ["Mutual funds", "Home loans", "Credit cards", "Petrol prices"],
+    "answerIndex": 0,
+    "explanation": "Net Asset Value is the per-unit price of a fund.",
+    "wrongLine": "NAV fund ka daam hai, petrol ka nahi.",
+    "tags": ["rapid"],
+    "verified": false
+  },
+  {
+    "id": "rapid-10",
+    "round": "rapid",
+    "difficulty": 1,
+    "text": "Higher risk usually comes with higher potential ___.",
+    "options": ["tax", "sleep", "rent", "return"],
+    "answerIndex": 3,
+    "explanation": "Investors expect more reward for taking more risk.",
+    "wrongLine": "Return. Neend nahi, wo to kam hogi.",
+    "tags": ["rapid", "risk"],
+    "verified": false
+  },
+  {
+    "id": "rapid-11",
+    "round": "rapid",
+    "difficulty": 2,
+    "text": "A stock split ___ the number of shares you hold.",
+    "options": ["decreases", "deletes", "increases", "freezes"],
+    "answerIndex": 2,
+    "explanation": "A split divides each share into more shares at a lower price; total value stays the same.",
+    "wrongLine": "Split se shares badhte hain, daam ghatta hai.",
+    "tags": ["rapid"],
+    "verified": false
+  },
+  {
+    "id": "rapid-12",
+    "round": "rapid",
+    "difficulty": 2,
+    "text": "A penny stock is typically:",
+    "options": [
+      "Priced exactly one rupee by law",
+      "Very low-priced and risky",
+      "Always profitable",
+      "Issued only to children"
+    ],
+    "answerIndex": 1,
+    "explanation": "Penny stocks are small, thinly traded and often volatile.",
+    "wrongLine": "Penny stock cute lagta hai, par risky hai.",
+    "tags": ["rapid", "risk"],
+    "verified": false
+  },
+  {
+    "id": "rapid-13",
+    "round": "rapid",
+    "difficulty": 1,
+    "text": "Indian stock exchanges are closed on:",
+    "options": ["Saturdays and Sundays", "Mondays", "Wednesdays", "Fridays"],
+    "answerIndex": 0,
+    "explanation": "Equity markets trade on weekdays, apart from holidays.",
+    "wrongLine": "Weekend pe market band. Chai peeke relax karo.",
+    "tags": ["rapid", "india"],
+    "verified": false
+  },
+  {
+    "id": "rapid-14",
+    "round": "rapid",
+    "difficulty": 2,
+    "text": "If the rupee depreciates, it:",
+    "options": [
+      "Buys more foreign currency",
+      "Turns into gold",
+      "Disappears",
+      "Buys less foreign currency"
+    ],
+    "answerIndex": 3,
+    "explanation": "A weaker rupee means more rupees per dollar.",
+    "wrongLine": "Depreciate = kamzor. Rupee ka mood off hai.",
+    "tags": ["rapid"],
+    "verified": false
+  },
+  {
+    "id": "rapid-15",
+    "round": "rapid",
+    "difficulty": 2,
+    "text": "A capital gain happens when you:",
+    "options": [
+      "Buy an asset",
+      "Pay your broker",
+      "Sell an asset for more than you paid",
+      "Receive a dividend"
+    ],
+    "answerIndex": 2,
+    "explanation": "Gain = selling price minus purchase price.",
+    "wrongLine": "Gain bechne pe hota hai, kharidne pe nahi.",
+    "tags": ["rapid"],
+    "verified": false
+  },
+  {
+    "id": "rapid-16",
+    "round": "rapid",
+    "difficulty": 1,
+    "text": "A \"blue-chip\" company is usually:",
+    "options": [
+      "Tiny and brand new",
+      "Large, established and reliable",
+      "Owned by a chip maker",
+      "Always blue-coloured"
+    ],
+    "answerIndex": 1,
+    "explanation": "Blue chips are big, stable companies with long track records.",
+    "wrongLine": "Blue-chip ka logo blue hona zaroori nahi.",
+    "tags": ["rapid"],
+    "verified": false
+  },
+  {
+    "id": "acronym-01",
+    "round": "acronym",
+    "difficulty": 1,
+    "text": "What does IPO stand for?",
+    "options": [
+      "Indian Profit Option",
+      "Investor Payment Order",
+      "Initial Public Offering",
+      "Internal Price Option"
+    ],
+    "answerIndex": 2,
+    "explanation": "A company first offers shares to the public.",
+    "wrongLine": "IPO mein 'I' Initial hai, Indian nahi.",
+    "tags": ["acronym"],
+    "verified": false
+  },
+  {
+    "id": "acronym-02",
+    "round": "acronym",
+    "difficulty": 1,
+    "text": "What does SEBI stand for?",
+    "options": [
+      "Stock Exchange Bank of India",
+      "Securities and Exchange Board of India",
+      "Safe Equity Bureau of India",
+      "Shares and Equity Banking Institute"
+    ],
+    "answerIndex": 1,
+    "explanation": "India's securities market regulator.",
+    "wrongLine": "SEBI bank nahi, regulator hai.",
+    "tags": ["acronym"],
+    "verified": false
+  },
+  {
+    "id": "acronym-03",
+    "round": "acronym",
+    "difficulty": 1,
+    "text": "What does NAV stand for?",
+    "options": [
+      "Net Asset Value",
+      "New Asset Variation",
+      "National Asset Voucher",
+      "Net Annual Volume"
+    ],
+    "answerIndex": 0,
+    "explanation": "The per-unit value of a fund.",
+    "wrongLine": "Net Asset Value. Navratri nahi.",
+    "tags": ["acronym"],
+    "verified": false
+  },
+  {
+    "id": "acronym-04",
+    "round": "acronym",
+    "difficulty": 2,
+    "text": "What does ETF stand for?",
+    "options": [
+      "Equity Transfer Form",
+      "Easy Trading Facility",
+      "Electronic Tax Filing",
+      "Exchange Traded Fund"
+    ],
+    "answerIndex": 3,
+    "explanation": "A fund that trades on an exchange.",
+    "wrongLine": "ETF mein T 'Traded' hai, 'Tax' nahi.",
+    "tags": ["acronym"],
+    "verified": false
+  },
+  {
+    "id": "acronym-05",
+    "round": "acronym",
+    "difficulty": 1,
+    "text": "What does SIP stand for?",
+    "options": [
+      "Simple Interest Payment",
+      "Stock Income Portfolio",
+      "Systematic Investment Plan",
+      "Secured Investment Policy"
+    ],
+    "answerIndex": 2,
+    "explanation": "Regular fixed investments.",
+    "wrongLine": "SIP sirf ek drink nahi hai.",
+    "tags": ["acronym"],
+    "verified": false
+  },
+  {
+    "id": "acronym-06",
+    "round": "acronym",
+    "difficulty": 2,
+    "text": "What does EPS stand for?",
+    "options": [
+      "Equity Price Summary",
+      "Earnings Per Share",
+      "Expected Profit Score",
+      "Estimated Payment System"
+    ],
+    "answerIndex": 1,
+    "explanation": "A company's profit divided by its number of shares.",
+    "wrongLine": "EPS = Earnings Per Share. Easy Peasy Solution nahi.",
+    "tags": ["acronym"],
+    "verified": false
+  },
+  {
+    "id": "acronym-07",
+    "round": "acronym",
+    "difficulty": 2,
+    "text": "What does ROE stand for?",
+    "options": ["Return on Equity", "Rate of Exchange", "Risk of Entry", "Rupees on Earnings"],
+    "answerIndex": 0,
+    "explanation": "Profit generated relative to shareholders' equity.",
+    "wrongLine": "ROE ka matlab Return on Equity, roye mat.",
+    "tags": ["acronym"],
+    "verified": false
+  },
+  {
+    "id": "acronym-08",
+    "round": "acronym",
+    "difficulty": 2,
+    "text": "What does CAGR stand for?",
+    "options": [
+      "Capital Asset Gain Ratio",
+      "Central Account Growth Report",
+      "Combined Average Gross Return",
+      "Compound Annual Growth Rate"
+    ],
+    "answerIndex": 3,
+    "explanation": "The smoothed yearly growth rate over a period.",
+    "wrongLine": "CAGR Compound Annual Growth Rate hai, ek cab company nahi.",
+    "tags": ["acronym"],
+    "verified": false
+  },
+  {
+    "id": "acronym-09",
+    "round": "acronym",
+    "difficulty": 2,
+    "text": "What does FPI stand for?",
+    "options": [
+      "Fixed Payment Instrument",
+      "Future Profit Index",
+      "Foreign Portfolio Investor",
+      "Federal Price Indicator"
+    ],
+    "answerIndex": 2,
+    "explanation": "A foreign investor holding Indian securities.",
+    "wrongLine": "FPI foreign hai, local nahi.",
+    "tags": ["acronym"],
+    "verified": false
+  },
+  {
+    "id": "acronym-10",
+    "round": "acronym",
+    "difficulty": 2,
+    "text": "What does AUM stand for?",
+    "options": [
+      "Annual Unit Market",
+      "Assets Under Management",
+      "Average Unit Margin",
+      "Account Under Monitoring"
+    ],
+    "answerIndex": 1,
+    "explanation": "The total value of assets a fund or firm manages.",
+    "wrongLine": "AUM mein 'M' Management hai, Market nahi.",
+    "tags": ["acronym"],
+    "verified": false
+  },
+  {
+    "id": "acronym-11",
+    "round": "acronym",
+    "difficulty": 1,
+    "text": "What does KYC stand for?",
+    "options": [
+      "Know Your Customer",
+      "Keep Your Cash",
+      "Key Yield Calculator",
+      "Kindly Yield Credit"
+    ],
+    "answerIndex": 0,
+    "explanation": "Identity checks done by financial institutions.",
+    "wrongLine": "KYC. Bank tumhe jaanna chahta hai.",
+    "tags": ["acronym"],
+    "verified": false
+  },
+  {
+    "id": "acronym-12",
+    "round": "acronym",
+    "difficulty": 3,
+    "text": "What does CRR stand for?",
+    "options": [
+      "Credit Return Rate",
+      "Central Rupee Reserve",
+      "Capital Risk Rating",
+      "Cash Reserve Ratio"
+    ],
+    "answerIndex": 3,
+    "explanation": "The share of deposits banks must keep with the RBI.",
+    "wrongLine": "CRR = Cash Reserve Ratio. Reserve, jo bank nahi chhoo sakta.",
+    "tags": ["acronym"],
+    "verified": false
+  },
+  {
+    "id": "acronym-13",
+    "round": "acronym",
+    "difficulty": 2,
+    "text": "What does NPA stand for?",
+    "options": [
+      "Net Profit Amount",
+      "National Payment Authority",
+      "Non-Performing Asset",
+      "New Policy Account"
+    ],
+    "answerIndex": 2,
+    "explanation": "A loan that has stopped being repaid.",
+    "wrongLine": "NPA = Non-Performing Asset. Naya Paisa Account nahi.",
+    "tags": ["acronym"],
+    "verified": false
+  },
+  {
+    "id": "acronym-14",
+    "round": "acronym",
+    "difficulty": 2,
+    "text": "What does ESOP stand for?",
+    "options": [
+      "Equity Share Offer Policy",
+      "Employee Stock Option Plan",
+      "Exchange Securities Order Process",
+      "Early Sale of Preferred shares"
+    ],
+    "answerIndex": 1,
+    "explanation": "A way for employees to get a stake in the company.",
+    "wrongLine": "ESOP ka E Employee hai. Tumhara bhi hissa ho sakta hai.",
+    "tags": ["acronym"],
+    "verified": false
+  },
+  {
+    "id": "acronym-15",
+    "round": "acronym",
+    "difficulty": 3,
+    "text": "What does EBITDA stand for?",
+    "options": [
+      "Earnings Before Interest, Taxes, Depreciation and Amortisation",
+      "Estimated Balance In The Digital Account",
+      "Equity Before Interest, Tax and Dividend Allocation",
+      "Earnings Beyond Income, Tax and Debt Adjustments"
+    ],
+    "answerIndex": 0,
+    "explanation": "A measure of operating profit before several costs.",
+    "wrongLine": "EBITDA ek lamba shabd hai. Bas itna hi.",
+    "tags": ["acronym"],
+    "verified": false
+  },
+  {
+    "id": "acronym-16",
+    "round": "acronym",
+    "difficulty": 2,
+    "text": "What does LTP stand for?",
+    "options": ["Latest Tax Payment", "Long Term Plan", "Limit Trade Price", "Last Traded Price"],
+    "answerIndex": 3,
+    "explanation": "The price at which a stock most recently traded.",
+    "wrongLine": "LTP = Last Traded Price. Late To Party nahi.",
+    "tags": ["acronym"],
+    "verified": false
+  }
+]

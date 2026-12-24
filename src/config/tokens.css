@@ -1,0 +1,149 @@
+/*
+  Design tokens. Owner: Workstream D.
+  Brand palette values (--brand-*) are overridden at runtime from brand.config.ts (see applyBrandPalette).
+*/
+:root {
+  /* Night palette */
+  --night-950: #090d12;
+  --night-900: #0d131a;
+  --night-800: #111b24;
+  --night-700: #1a2733;
+  --night-600: #263747;
+
+  /* Festive / accent */
+  --marigold: #efb65d;
+  --gold: #f5dbab;
+  --ember: #e87552;
+  --lamp: #ffaa33;
+
+  /* Glass and ground */
+  --glass: #8fd3d9;
+  --ground: #1f2d2b;
+  --ground-warm: #2a1d17;
+
+  /* Brand slots (overridden from brand.config.ts) */
+  --brand-primary: var(--night-900);
+  --brand-accent: var(--marigold);
+  --brand-glass: var(--glass);
+
+  /* Text */
+  --text: #f5dbab;
+  --text-dim: #cbbd9e;
+  --text-faint: #8d8470;
+  --text-on-accent: #1a1308;
+
+  /* Surfaces */
+  --surface: rgb(13 19 26 / 78%);
+  --surface-strong: rgb(13 19 26 / 92%);
+  --border: rgb(245 219 171 / 18%);
+  --border-strong: rgb(245 219 171 / 38%);
+
+  /* Typography */
+  --font-sans: 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --fs-xs: 0.6875rem; /* 11px */
+  --fs-sm: 0.8125rem; /* 13px */
+  --fs-md: 0.9375rem; /* 15px */
+  --fs-lg: 1.125rem; /* 18px */
+  --fs-xl: 1.5rem; /* 24px */
+  --fs-2xl: 2.25rem; /* 36px */
+  --fs-3xl: 3.5rem; /* 56px */
+
+  /* Spacing (4px base) */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 3rem;
+
+  /* Shape */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  /* Layers: always use these, never raw z-index numbers */
+  --z-canvas: 0;
+  --z-scene: 5; /* per-scene DOM overlays (landing, pickers) */
+  --z-hud: 10;
+  --z-overlay: 20;
+  --z-modal: 30;
+  --z-toast: 40;
+  --z-fade: 50;
+  --z-debug: 60; /* dev-only debug panel */
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 120ms;
+  --dur-med: 240ms;
+  --dur-slow: 480ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-med: 0ms;
+    --dur-slow: 0ms;
+  }
+}
+
+/* Base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--night-900);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: var(--fs-md);
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--marigold);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

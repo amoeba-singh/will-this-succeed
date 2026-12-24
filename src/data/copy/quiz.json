@@ -1,0 +1,122 @@
+{
+  "title": "Quiz Arena",
+  "host": "Host Bhaiya",
+  "intro": {
+    "title": "Quiz Arena",
+    "sub": "Four rounds, three lifelines, one stamp. Sab kuch finance ka, sab kuch thoda funny.",
+    "rules": [
+      "Basics, Desi Markets, Rapid Fire, Guess the Acronym.",
+      "Lifelines work once per run, not in Rapid Fire.",
+      "Finish all four rounds and the stamp is yours.",
+      "Questions are marked unverified until a human fact-checks them."
+    ],
+    "start": "Shuru karein",
+    "leave": "Bahar niklo"
+  },
+  "rounds": {
+    "basics": {
+      "name": "Round 1: Basics",
+      "blurb": "Warm-up. Chai pi lo, phir shuru karo."
+    },
+    "indian": {
+      "name": "Round 2: Desi Markets",
+      "blurb": "Dalal Street ke kisse. Thoda dhyan se."
+    },
+    "rapid": {
+      "name": "Round 3: Rapid Fire",
+      "blurb": "{seconds} seconds per question. Jaldi ka bonus milta hai. Lifelines band."
+    },
+    "acronym": {
+      "name": "Round 4: Guess the Acronym",
+      "blurb": "Finance ka sab short form mein hota hai. Chalo, full form batao."
+    }
+  },
+  "go": "Round shuru",
+  "question": "Question {n} of {total}",
+  "score": "Score {score}",
+  "streak": "Streak x{n}",
+  "next": "Next",
+  "finish": "See results",
+  "timeLeft": "{s}s",
+  "lifelines": {
+    "label": "Lifelines",
+    "fifty": "50-50",
+    "poll": "Audience poll",
+    "phone": "Phone a friend",
+    "used": "Used"
+  },
+  "poll": {
+    "title": "The audience says"
+  },
+  "phone": {
+    "sure": [
+      "Haan haan, {answer}. 100% sure. Mere dimaag mein bilkul clear hai.",
+      "Easy hai yaar. {answer}. Isme kya sochna."
+    ],
+    "maybe": [
+      "Hmm… mujhe lagta hai {answer}. Ya shayad nahi. Par {answer}.",
+      "Mera guess {answer} hai. Zyada pressure mat do."
+    ],
+    "clueless": [
+      "Arre mujhe to kuch nahi pata. {answer}? Mera chai ka time hai, bye.",
+      "Pata nahi bhai. {answer} bol deta hoon. Galat nikla to mera naam mat lena."
+    ]
+  },
+  "phoneFrom": "Your friend says",
+  "commentary": {
+    "correct": [
+      "Bilkul sahi!",
+      "Wah! Dalal Street aap pe naaz karti hai.",
+      "Sahi jawab. Ab chai banti hai.",
+      "Perfect. Analyst bhi impress ho gaya."
+    ],
+    "streak": [
+      "{n} sahi lagataar. Market maker ho kya?",
+      "Streak x{n}! Bas ab overconfident mat ho jana."
+    ],
+    "wrong": [
+      "Arre!",
+      "Galat. Par koi baat nahi, market bhi aise hi sikhata hai.",
+      "Oho. Stop-loss laga lo agle sawaal ke liye."
+    ],
+    "timeout": ["Time khatam. Market ne intezaar nahi kiya.", "Ghadi ki tik tik… aur aap chup."],
+    "removed": "Option removed",
+    "answerWas": "Answer: {answer}"
+  },
+  "results": {
+    "title": "Quiz complete",
+    "score": "{score} of {max}",
+    "correct": "{n} of {total} correct",
+    "best": "Best streak: {n}",
+    "stamp": "Quiz Arena stamp added to your passport.",
+    "close": "Back to the arena",
+    "ranks": {
+      "intern": {
+        "name": "Intern",
+        "line": "Coffee run ke liye perfect. Seekhne ka safar abhi shuru hua hai."
+      },
+      "analyst": {
+        "name": "Analyst",
+        "line": "Basics ho gaye. Ab Excel se dosti karo."
+      },
+      "associate": {
+        "name": "Associate",
+        "line": "Solid. Meeting mein aap bol sakte ho."
+      },
+      "vp": {
+        "name": "Vice President",
+        "line": "Impressive. Calendar ab aapka dushman hai."
+      },
+      "md": {
+        "name": "Managing Director",
+        "line": "Poori quiz hila di. Corner office aapka intezaar kar raha hai."
+      }
+    },
+    "takeaway": "Rank: {rank}"
+  },
+  "floor": {
+    "podium": "Contestant podium",
+    "verb": "PLAY",
+    "label": "Quiz Arena"
+  }
+}

@@ -1,0 +1,140 @@
+.passport-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  background: rgb(5 8 12 / 62%);
+  pointer-events: auto;
+}
+
+.passport {
+  width: min(34rem, 94vw);
+  padding: var(--sp-5);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  background: #1a1612;
+  box-shadow: 0 20px 60px rgb(0 0 0 / 60%);
+}
+
+.passport-title {
+  margin: 0;
+  color: var(--brand-accent);
+  font-family: var(--font-serif);
+  font-size: var(--fs-2xl);
+}
+
+.passport-sub,
+.passport-note {
+  color: var(--text-dim);
+  font-size: var(--fs-sm);
+}
+
+.passport-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--sp-2);
+  margin: var(--sp-3) 0;
+  padding: 0;
+  list-style: none;
+}
+
+.passport-stamp {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: var(--sp-3) var(--sp-1);
+  border: 2px dashed var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-faint);
+  text-align: center;
+}
+
+.passport-stamp.is-got {
+  border: 2px solid var(--brand-accent);
+  background: rgb(239 182 93 / 10%);
+  color: var(--text);
+  transform: rotate(-3deg);
+}
+
+.passport-floor {
+  font-family: var(--font-serif);
+  font-size: var(--fs-2xl);
+  font-weight: 700;
+}
+
+.passport-name {
+  font-size: var(--fs-xs);
+}
+
+.passport-state {
+  font-size: var(--fs-xs);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.passport-progress {
+  margin: 0;
+  font-weight: 700;
+}
+
+.passport {
+  max-height: 92vh;
+  overflow-y: auto;
+}
+
+.passport-h {
+  margin: var(--sp-4) 0 var(--sp-2);
+  color: var(--brand-accent);
+  font-family: var(--font-serif);
+  font-size: var(--fs-lg);
+}
+
+.passport-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--fs-sm);
+}
+
+.passport-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  padding: var(--sp-1) 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.passport-list small {
+  color: var(--text-dim);
+}
+
+.bingo-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--sp-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bingo-cell {
+  display: grid;
+  min-height: 3rem;
+  padding: var(--sp-1);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+  color: var(--text-dim);
+  font-size: var(--fs-xs);
+  text-align: center;
+  place-items: center;
+}
+
+.bingo-cell.is-got {
+  border-style: solid;
+  border-color: var(--brand-accent);
+  background: rgb(255 210 74 / 14%);
+  color: var(--text);
+  font-weight: 700;
+}

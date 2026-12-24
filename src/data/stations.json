@@ -1,0 +1,1235 @@
+[
+  {
+    "id": "western-churchgate",
+    "name": "Churchgate",
+    "line": "western",
+    "order": 0,
+    "rideMinutesToGoregaon": 43,
+    "verified": false
+  },
+  {
+    "id": "western-marine-lines",
+    "name": "Marine Lines",
+    "line": "western",
+    "order": 1,
+    "rideMinutesToGoregaon": 41,
+    "verified": false
+  },
+  {
+    "id": "western-charni-road",
+    "name": "Charni Road",
+    "line": "western",
+    "order": 2,
+    "rideMinutesToGoregaon": 38,
+    "verified": false
+  },
+  {
+    "id": "western-grant-road",
+    "name": "Grant Road",
+    "line": "western",
+    "order": 3,
+    "rideMinutesToGoregaon": 36,
+    "verified": false
+  },
+  {
+    "id": "western-mumbai-central",
+    "name": "Mumbai Central",
+    "line": "western",
+    "order": 4,
+    "rideMinutesToGoregaon": 34,
+    "verified": false
+  },
+  {
+    "id": "western-mahalaxmi",
+    "name": "Mahalaxmi",
+    "line": "western",
+    "order": 5,
+    "rideMinutesToGoregaon": 31,
+    "verified": false
+  },
+  {
+    "id": "western-lower-parel",
+    "name": "Lower Parel",
+    "line": "western",
+    "order": 6,
+    "rideMinutesToGoregaon": 29,
+    "verified": false
+  },
+  {
+    "id": "western-prabhadevi",
+    "name": "Prabhadevi",
+    "line": "western",
+    "order": 7,
+    "rideMinutesToGoregaon": 26,
+    "verified": false
+  },
+  {
+    "id": "western-dadar",
+    "name": "Dadar",
+    "line": "western",
+    "order": 8,
+    "rideMinutesToGoregaon": 24,
+    "verified": false
+  },
+  {
+    "id": "western-matunga-road",
+    "name": "Matunga Road",
+    "line": "western",
+    "order": 9,
+    "rideMinutesToGoregaon": 22,
+    "verified": false
+  },
+  {
+    "id": "western-mahim-junction",
+    "name": "Mahim Junction",
+    "line": "western",
+    "order": 10,
+    "rideMinutesToGoregaon": 19,
+    "verified": false
+  },
+  {
+    "id": "western-bandra",
+    "name": "Bandra",
+    "line": "western",
+    "order": 11,
+    "rideMinutesToGoregaon": 17,
+    "verified": false
+  },
+  {
+    "id": "western-khar-road",
+    "name": "Khar Road",
+    "line": "western",
+    "order": 12,
+    "rideMinutesToGoregaon": 14,
+    "verified": false
+  },
+  {
+    "id": "western-santacruz",
+    "name": "Santacruz",
+    "line": "western",
+    "order": 13,
+    "rideMinutesToGoregaon": 12,
+    "verified": false
+  },
+  {
+    "id": "western-vile-parle",
+    "name": "Vile Parle",
+    "line": "western",
+    "order": 14,
+    "rideMinutesToGoregaon": 10,
+    "verified": false
+  },
+  {
+    "id": "western-andheri",
+    "name": "Andheri",
+    "line": "western",
+    "order": 15,
+    "rideMinutesToGoregaon": 7,
+    "verified": false
+  },
+  {
+    "id": "western-jogeshwari",
+    "name": "Jogeshwari",
+    "line": "western",
+    "order": 16,
+    "rideMinutesToGoregaon": 5,
+    "verified": false
+  },
+  {
+    "id": "western-ram-mandir",
+    "name": "Ram Mandir",
+    "line": "western",
+    "order": 17,
+    "rideMinutesToGoregaon": 2,
+    "verified": false
+  },
+  {
+    "id": "western-goregaon",
+    "name": "Goregaon",
+    "line": "western",
+    "order": 18,
+    "rideMinutesToGoregaon": 0,
+    "verified": false
+  },
+  {
+    "id": "western-malad",
+    "name": "Malad",
+    "line": "western",
+    "order": 19,
+    "rideMinutesToGoregaon": 2,
+    "verified": false
+  },
+  {
+    "id": "western-kandivali",
+    "name": "Kandivali",
+    "line": "western",
+    "order": 20,
+    "rideMinutesToGoregaon": 5,
+    "verified": false
+  },
+  {
+    "id": "western-borivali",
+    "name": "Borivali",
+    "line": "western",
+    "order": 21,
+    "rideMinutesToGoregaon": 7,
+    "verified": false
+  },
+  {
+    "id": "western-dahisar",
+    "name": "Dahisar",
+    "line": "western",
+    "order": 22,
+    "rideMinutesToGoregaon": 10,
+    "verified": false
+  },
+  {
+    "id": "western-mira-road",
+    "name": "Mira Road",
+    "line": "western",
+    "order": 23,
+    "rideMinutesToGoregaon": 12,
+    "verified": false
+  },
+  {
+    "id": "western-bhayandar",
+    "name": "Bhayandar",
+    "line": "western",
+    "order": 24,
+    "rideMinutesToGoregaon": 14,
+    "verified": false
+  },
+  {
+    "id": "western-naigaon",
+    "name": "Naigaon",
+    "line": "western",
+    "order": 25,
+    "rideMinutesToGoregaon": 17,
+    "verified": false
+  },
+  {
+    "id": "western-vasai-road",
+    "name": "Vasai Road",
+    "line": "western",
+    "order": 26,
+    "rideMinutesToGoregaon": 19,
+    "verified": false
+  },
+  {
+    "id": "western-nalasopara",
+    "name": "Nalasopara",
+    "line": "western",
+    "order": 27,
+    "rideMinutesToGoregaon": 22,
+    "verified": false
+  },
+  {
+    "id": "western-virar",
+    "name": "Virar",
+    "line": "western",
+    "order": 28,
+    "rideMinutesToGoregaon": 24,
+    "verified": false
+  },
+  {
+    "id": "western-vaitarna",
+    "name": "Vaitarna",
+    "line": "western",
+    "order": 29,
+    "rideMinutesToGoregaon": 30,
+    "verified": false
+  },
+  {
+    "id": "western-saphale",
+    "name": "Saphale",
+    "line": "western",
+    "order": 30,
+    "rideMinutesToGoregaon": 37,
+    "verified": false
+  },
+  {
+    "id": "western-kelve-road",
+    "name": "Kelve Road",
+    "line": "western",
+    "order": 31,
+    "rideMinutesToGoregaon": 43,
+    "verified": false
+  },
+  {
+    "id": "western-palghar",
+    "name": "Palghar",
+    "line": "western",
+    "order": 32,
+    "rideMinutesToGoregaon": 50,
+    "verified": false
+  },
+  {
+    "id": "western-umroli",
+    "name": "Umroli",
+    "line": "western",
+    "order": 33,
+    "rideMinutesToGoregaon": 56,
+    "verified": false
+  },
+  {
+    "id": "western-boisar",
+    "name": "Boisar",
+    "line": "western",
+    "order": 34,
+    "rideMinutesToGoregaon": 62,
+    "verified": false
+  },
+  {
+    "id": "western-vangaon",
+    "name": "Vangaon",
+    "line": "western",
+    "order": 35,
+    "rideMinutesToGoregaon": 69,
+    "verified": false
+  },
+  {
+    "id": "western-dahanu-road",
+    "name": "Dahanu Road",
+    "line": "western",
+    "order": 36,
+    "rideMinutesToGoregaon": 75,
+    "verified": false
+  },
+  {
+    "id": "central-chhatrapati-shivaji-maharaj-terminus",
+    "name": "Chhatrapati Shivaji Maharaj Terminus",
+    "line": "central",
+    "order": 0,
+    "rideMinutesToGoregaon": 48,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-masjid",
+    "name": "Masjid",
+    "line": "central",
+    "order": 1,
+    "rideMinutesToGoregaon": 46,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-sandhurst-road",
+    "name": "Sandhurst Road",
+    "line": "central",
+    "order": 2,
+    "rideMinutesToGoregaon": 43,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-byculla",
+    "name": "Byculla",
+    "line": "central",
+    "order": 3,
+    "rideMinutesToGoregaon": 40,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-chinchpokli",
+    "name": "Chinchpokli",
+    "line": "central",
+    "order": 4,
+    "rideMinutesToGoregaon": 38,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-currey-road",
+    "name": "Currey Road",
+    "line": "central",
+    "order": 5,
+    "rideMinutesToGoregaon": 35,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-parel",
+    "name": "Parel",
+    "line": "central",
+    "order": 6,
+    "rideMinutesToGoregaon": 33,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-dadar",
+    "name": "Dadar",
+    "line": "central",
+    "order": 7,
+    "rideMinutesToGoregaon": 30,
+    "verified": false
+  },
+  {
+    "id": "central-matunga",
+    "name": "Matunga",
+    "line": "central",
+    "order": 8,
+    "rideMinutesToGoregaon": 33,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-sion",
+    "name": "Sion",
+    "line": "central",
+    "order": 9,
+    "rideMinutesToGoregaon": 35,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-kurla",
+    "name": "Kurla",
+    "line": "central",
+    "order": 10,
+    "rideMinutesToGoregaon": 38,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-vidyavihar",
+    "name": "Vidyavihar",
+    "line": "central",
+    "order": 11,
+    "rideMinutesToGoregaon": 40,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-ghatkopar",
+    "name": "Ghatkopar",
+    "line": "central",
+    "order": 12,
+    "rideMinutesToGoregaon": 43,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-vikhroli",
+    "name": "Vikhroli",
+    "line": "central",
+    "order": 13,
+    "rideMinutesToGoregaon": 46,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-kanjurmarg",
+    "name": "Kanjurmarg",
+    "line": "central",
+    "order": 14,
+    "rideMinutesToGoregaon": 48,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-bhandup",
+    "name": "Bhandup",
+    "line": "central",
+    "order": 15,
+    "rideMinutesToGoregaon": 51,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-nahur",
+    "name": "Nahur",
+    "line": "central",
+    "order": 16,
+    "rideMinutesToGoregaon": 53,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-mulund",
+    "name": "Mulund",
+    "line": "central",
+    "order": 17,
+    "rideMinutesToGoregaon": 56,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-thane",
+    "name": "Thane",
+    "line": "central",
+    "order": 18,
+    "rideMinutesToGoregaon": 59,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-kalva",
+    "name": "Kalva",
+    "line": "central",
+    "order": 19,
+    "rideMinutesToGoregaon": 61,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-mumbra",
+    "name": "Mumbra",
+    "line": "central",
+    "order": 20,
+    "rideMinutesToGoregaon": 64,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-diva",
+    "name": "Diva",
+    "line": "central",
+    "order": 21,
+    "rideMinutesToGoregaon": 66,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-kopar",
+    "name": "Kopar",
+    "line": "central",
+    "order": 22,
+    "rideMinutesToGoregaon": 69,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-dombivli",
+    "name": "Dombivli",
+    "line": "central",
+    "order": 23,
+    "rideMinutesToGoregaon": 72,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-thakurli",
+    "name": "Thakurli",
+    "line": "central",
+    "order": 24,
+    "rideMinutesToGoregaon": 74,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-kalyan",
+    "name": "Kalyan",
+    "line": "central",
+    "order": 25,
+    "rideMinutesToGoregaon": 77,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-vithalwadi",
+    "name": "Vithalwadi",
+    "line": "central",
+    "order": 26,
+    "rideMinutesToGoregaon": 79,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-ulhasnagar",
+    "name": "Ulhasnagar",
+    "line": "central",
+    "order": 27,
+    "rideMinutesToGoregaon": 82,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-ambernath",
+    "name": "Ambernath",
+    "line": "central",
+    "order": 28,
+    "rideMinutesToGoregaon": 85,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "central-badlapur",
+    "name": "Badlapur",
+    "line": "central",
+    "order": 29,
+    "rideMinutesToGoregaon": 87,
+    "verified": false,
+    "interchange": "Dadar"
+  },
+  {
+    "id": "harbour-chhatrapati-shivaji-maharaj-terminus",
+    "name": "Chhatrapati Shivaji Maharaj Terminus",
+    "line": "harbour",
+    "order": 0,
+    "rideMinutesToGoregaon": 41,
+    "verified": false
+  },
+  {
+    "id": "harbour-masjid",
+    "name": "Masjid",
+    "line": "harbour",
+    "order": 1,
+    "rideMinutesToGoregaon": 38,
+    "verified": false
+  },
+  {
+    "id": "harbour-sandhurst-road",
+    "name": "Sandhurst Road",
+    "line": "harbour",
+    "order": 2,
+    "rideMinutesToGoregaon": 36,
+    "verified": false
+  },
+  {
+    "id": "harbour-dockyard-road",
+    "name": "Dockyard Road",
+    "line": "harbour",
+    "order": 3,
+    "rideMinutesToGoregaon": 34,
+    "verified": false
+  },
+  {
+    "id": "harbour-reay-road",
+    "name": "Reay Road",
+    "line": "harbour",
+    "order": 4,
+    "rideMinutesToGoregaon": 31,
+    "verified": false
+  },
+  {
+    "id": "harbour-cotton-green",
+    "name": "Cotton Green",
+    "line": "harbour",
+    "order": 5,
+    "rideMinutesToGoregaon": 29,
+    "verified": false
+  },
+  {
+    "id": "harbour-sewri",
+    "name": "Sewri",
+    "line": "harbour",
+    "order": 6,
+    "rideMinutesToGoregaon": 26,
+    "verified": false
+  },
+  {
+    "id": "harbour-wadala-road",
+    "name": "Wadala Road",
+    "line": "harbour",
+    "order": 7,
+    "rideMinutesToGoregaon": 24,
+    "verified": false
+  },
+  {
+    "id": "harbour-king-s-circle",
+    "name": "King's Circle",
+    "line": "harbour",
+    "order": 8,
+    "rideMinutesToGoregaon": 22,
+    "verified": false
+  },
+  {
+    "id": "harbour-mahim-junction",
+    "name": "Mahim Junction",
+    "line": "harbour",
+    "order": 9,
+    "rideMinutesToGoregaon": 19,
+    "verified": false
+  },
+  {
+    "id": "harbour-bandra",
+    "name": "Bandra",
+    "line": "harbour",
+    "order": 10,
+    "rideMinutesToGoregaon": 17,
+    "verified": false
+  },
+  {
+    "id": "harbour-khar-road",
+    "name": "Khar Road",
+    "line": "harbour",
+    "order": 11,
+    "rideMinutesToGoregaon": 14,
+    "verified": false
+  },
+  {
+    "id": "harbour-santacruz",
+    "name": "Santacruz",
+    "line": "harbour",
+    "order": 12,
+    "rideMinutesToGoregaon": 12,
+    "verified": false
+  },
+  {
+    "id": "harbour-vile-parle",
+    "name": "Vile Parle",
+    "line": "harbour",
+    "order": 13,
+    "rideMinutesToGoregaon": 10,
+    "verified": false
+  },
+  {
+    "id": "harbour-andheri",
+    "name": "Andheri",
+    "line": "harbour",
+    "order": 14,
+    "rideMinutesToGoregaon": 7,
+    "verified": false
+  },
+  {
+    "id": "harbour-jogeshwari",
+    "name": "Jogeshwari",
+    "line": "harbour",
+    "order": 15,
+    "rideMinutesToGoregaon": 5,
+    "verified": false
+  },
+  {
+    "id": "harbour-ram-mandir",
+    "name": "Ram Mandir",
+    "line": "harbour",
+    "order": 16,
+    "rideMinutesToGoregaon": 2,
+    "verified": false
+  },
+  {
+    "id": "harbour-goregaon",
+    "name": "Goregaon",
+    "line": "harbour",
+    "order": 17,
+    "rideMinutesToGoregaon": 0,
+    "verified": false
+  },
+  {
+    "id": "harbour-guru-tegh-bahadur-nagar",
+    "name": "Guru Tegh Bahadur Nagar",
+    "line": "harbour",
+    "order": 18,
+    "rideMinutesToGoregaon": 32,
+    "interchange": "Wadala Road",
+    "verified": false
+  },
+  {
+    "id": "harbour-chunabhatti",
+    "name": "Chunabhatti",
+    "line": "harbour",
+    "order": 19,
+    "rideMinutesToGoregaon": 35,
+    "interchange": "Wadala Road",
+    "verified": false
+  },
+  {
+    "id": "harbour-kurla",
+    "name": "Kurla",
+    "line": "harbour",
+    "order": 20,
+    "rideMinutesToGoregaon": 38,
+    "interchange": "Wadala Road",
+    "verified": false
+  },
+  {
+    "id": "harbour-tilak-nagar",
+    "name": "Tilak Nagar",
+    "line": "harbour",
+    "order": 21,
+    "rideMinutesToGoregaon": 40,
+    "interchange": "Wadala Road",
+    "verified": false
+  },
+  {
+    "id": "harbour-chembur",
+    "name": "Chembur",
+    "line": "harbour",
+    "order": 22,
+    "rideMinutesToGoregaon": 42,
+    "interchange": "Wadala Road",
+    "verified": false
+  },
+  {
+    "id": "harbour-govandi",
+    "name": "Govandi",
+    "line": "harbour",
+    "order": 23,
+    "rideMinutesToGoregaon": 45,
+    "interchange": "Wadala Road",
+    "verified": false
+  },
+  {
+    "id": "harbour-mankhurd",
+    "name": "Mankhurd",
+    "line": "harbour",
+    "order": 24,
+    "rideMinutesToGoregaon": 48,
+    "interchange": "Wadala Road",
+    "verified": false
+  },
+  {
+    "id": "harbour-vashi",
+    "name": "Vashi",
+    "line": "harbour",
+    "order": 25,
+    "rideMinutesToGoregaon": 50,
+    "interchange": "Wadala Road",
+    "verified": false
+  },
+  {
+    "id": "harbour-sanpada",
+    "name": "Sanpada",
+    "line": "harbour",
+    "order": 26,
+    "rideMinutesToGoregaon": 52,
+    "interchange": "Wadala Road",
+    "verified": false
+  },
+  {
+    "id": "harbour-juinagar",
+    "name": "Juinagar",
+    "line": "harbour",
+    "order": 27,
+    "rideMinutesToGoregaon": 55,
+    "interchange": "Wadala Road",
+    "verified": false
+  },
+  {
+    "id": "harbour-nerul",
+    "name": "Nerul",
+    "line": "harbour",
+    "order": 28,
+    "rideMinutesToGoregaon": 58,
+    "interchange": "Wadala Road",
+    "verified": false
+  },
+  {
+    "id": "harbour-seawoods-darave",
+    "name": "Seawoods-Darave",
+    "line": "harbour",
+    "order": 29,
+    "rideMinutesToGoregaon": 60,
+    "interchange": "Wadala Road",
+    "verified": false
+  },
+  {
+    "id": "harbour-cbd-belapur",
+    "name": "CBD Belapur",
+    "line": "harbour",
+    "order": 30,
+    "rideMinutesToGoregaon": 62,
+    "interchange": "Wadala Road",
+    "verified": false
+  },
+  {
+    "id": "harbour-kharghar",
+    "name": "Kharghar",
+    "line": "harbour",
+    "order": 31,
+    "rideMinutesToGoregaon": 65,
+    "interchange": "Wadala Road",
+    "verified": false
+  },
+  {
+    "id": "harbour-mansarovar",
+    "name": "Mansarovar",
+    "line": "harbour",
+    "order": 32,
+    "rideMinutesToGoregaon": 68,
+    "interchange": "Wadala Road",
+    "verified": false
+  },
+  {
+    "id": "harbour-khandeshwar",
+    "name": "Khandeshwar",
+    "line": "harbour",
+    "order": 33,
+    "rideMinutesToGoregaon": 70,
+    "interchange": "Wadala Road",
+    "verified": false
+  },
+  {
+    "id": "harbour-panvel",
+    "name": "Panvel",
+    "line": "harbour",
+    "order": 34,
+    "rideMinutesToGoregaon": 72,
+    "interchange": "Wadala Road",
+    "verified": false
+  },
+  {
+    "id": "metro-versova-line-1",
+    "name": "Versova (Line 1)",
+    "line": "metro",
+    "order": 0,
+    "rideMinutesToGoregaon": 20,
+    "verified": false,
+    "interchange": "Andheri"
+  },
+  {
+    "id": "metro-d-n-nagar-line-1",
+    "name": "D N Nagar (Line 1)",
+    "line": "metro",
+    "order": 1,
+    "rideMinutesToGoregaon": 18,
+    "verified": false,
+    "interchange": "Andheri"
+  },
+  {
+    "id": "metro-azad-nagar-line-1",
+    "name": "Azad Nagar (Line 1)",
+    "line": "metro",
+    "order": 2,
+    "rideMinutesToGoregaon": 15,
+    "verified": false,
+    "interchange": "Andheri"
+  },
+  {
+    "id": "metro-andheri-line-1",
+    "name": "Andheri (Line 1)",
+    "line": "metro",
+    "order": 3,
+    "rideMinutesToGoregaon": 13,
+    "verified": false
+  },
+  {
+    "id": "metro-western-express-highway-line-1",
+    "name": "Western Express Highway (Line 1)",
+    "line": "metro",
+    "order": 4,
+    "rideMinutesToGoregaon": 15,
+    "verified": false,
+    "interchange": "Andheri"
+  },
+  {
+    "id": "metro-chakala-j-b-nagar-line-1",
+    "name": "Chakala (J B Nagar) (Line 1)",
+    "line": "metro",
+    "order": 5,
+    "rideMinutesToGoregaon": 18,
+    "verified": false,
+    "interchange": "Andheri"
+  },
+  {
+    "id": "metro-airport-road-line-1",
+    "name": "Airport Road (Line 1)",
+    "line": "metro",
+    "order": 6,
+    "rideMinutesToGoregaon": 20,
+    "verified": false,
+    "interchange": "Andheri"
+  },
+  {
+    "id": "metro-marol-naka-line-1",
+    "name": "Marol Naka (Line 1)",
+    "line": "metro",
+    "order": 7,
+    "rideMinutesToGoregaon": 22,
+    "verified": false,
+    "interchange": "Andheri"
+  },
+  {
+    "id": "metro-saki-naka-line-1",
+    "name": "Saki Naka (Line 1)",
+    "line": "metro",
+    "order": 8,
+    "rideMinutesToGoregaon": 24,
+    "verified": false,
+    "interchange": "Andheri"
+  },
+  {
+    "id": "metro-asalpha-line-1",
+    "name": "Asalpha (Line 1)",
+    "line": "metro",
+    "order": 9,
+    "rideMinutesToGoregaon": 26,
+    "verified": false,
+    "interchange": "Andheri"
+  },
+  {
+    "id": "metro-jagruti-nagar-line-1",
+    "name": "Jagruti Nagar (Line 1)",
+    "line": "metro",
+    "order": 10,
+    "rideMinutesToGoregaon": 29,
+    "verified": false,
+    "interchange": "Andheri"
+  },
+  {
+    "id": "metro-ghatkopar-line-1",
+    "name": "Ghatkopar (Line 1)",
+    "line": "metro",
+    "order": 11,
+    "rideMinutesToGoregaon": 31,
+    "verified": false,
+    "interchange": "Andheri"
+  },
+  {
+    "id": "metro-dahisar-east-line-2a",
+    "name": "Dahisar East (Line 2A)",
+    "line": "metro",
+    "order": 12,
+    "rideMinutesToGoregaon": 27,
+    "verified": false
+  },
+  {
+    "id": "metro-anand-nagar-line-2a",
+    "name": "Anand Nagar (Line 2A)",
+    "line": "metro",
+    "order": 13,
+    "rideMinutesToGoregaon": 25,
+    "verified": false
+  },
+  {
+    "id": "metro-kandarpada-line-2a",
+    "name": "Kandarpada (Line 2A)",
+    "line": "metro",
+    "order": 14,
+    "rideMinutesToGoregaon": 23,
+    "verified": false
+  },
+  {
+    "id": "metro-mandapeshwar-line-2a",
+    "name": "Mandapeshwar (Line 2A)",
+    "line": "metro",
+    "order": 15,
+    "rideMinutesToGoregaon": 21,
+    "verified": false
+  },
+  {
+    "id": "metro-eksar-line-2a",
+    "name": "Eksar (Line 2A)",
+    "line": "metro",
+    "order": 16,
+    "rideMinutesToGoregaon": 19,
+    "verified": false
+  },
+  {
+    "id": "metro-borivali-west-line-2a",
+    "name": "Borivali West (Line 2A)",
+    "line": "metro",
+    "order": 17,
+    "rideMinutesToGoregaon": 17,
+    "verified": false
+  },
+  {
+    "id": "metro-pahadi-eksar-line-2a",
+    "name": "Pahadi Eksar (Line 2A)",
+    "line": "metro",
+    "order": 18,
+    "rideMinutesToGoregaon": 15,
+    "verified": false
+  },
+  {
+    "id": "metro-kandivali-west-line-2a",
+    "name": "Kandivali West (Line 2A)",
+    "line": "metro",
+    "order": 19,
+    "rideMinutesToGoregaon": 13,
+    "verified": false
+  },
+  {
+    "id": "metro-dahanukarwadi-line-2a",
+    "name": "Dahanukarwadi (Line 2A)",
+    "line": "metro",
+    "order": 20,
+    "rideMinutesToGoregaon": 10,
+    "verified": false
+  },
+  {
+    "id": "metro-valnai-line-2a",
+    "name": "Valnai (Line 2A)",
+    "line": "metro",
+    "order": 21,
+    "rideMinutesToGoregaon": 8,
+    "verified": false
+  },
+  {
+    "id": "metro-malad-west-line-2a",
+    "name": "Malad West (Line 2A)",
+    "line": "metro",
+    "order": 22,
+    "rideMinutesToGoregaon": 6,
+    "verified": false
+  },
+  {
+    "id": "metro-lower-malad-line-2a",
+    "name": "Lower Malad (Line 2A)",
+    "line": "metro",
+    "order": 23,
+    "rideMinutesToGoregaon": 4,
+    "verified": false
+  },
+  {
+    "id": "metro-pahadi-goregaon-line-2a",
+    "name": "Pahadi Goregaon (Line 2A)",
+    "line": "metro",
+    "order": 24,
+    "rideMinutesToGoregaon": 2,
+    "verified": false
+  },
+  {
+    "id": "metro-goregaon-west-line-2a",
+    "name": "Goregaon West (Line 2A)",
+    "line": "metro",
+    "order": 25,
+    "rideMinutesToGoregaon": 0,
+    "verified": false
+  },
+  {
+    "id": "metro-oshiwara-line-2a",
+    "name": "Oshiwara (Line 2A)",
+    "line": "metro",
+    "order": 26,
+    "rideMinutesToGoregaon": 2,
+    "verified": false
+  },
+  {
+    "id": "metro-lower-oshiwara-line-2a",
+    "name": "Lower Oshiwara (Line 2A)",
+    "line": "metro",
+    "order": 27,
+    "rideMinutesToGoregaon": 4,
+    "verified": false
+  },
+  {
+    "id": "metro-andheri-west-line-2a",
+    "name": "Andheri West (Line 2A)",
+    "line": "metro",
+    "order": 28,
+    "rideMinutesToGoregaon": 6,
+    "verified": false
+  },
+  {
+    "id": "metro-dahisar-east-line-7",
+    "name": "Dahisar East (Line 7)",
+    "line": "metro",
+    "order": 29,
+    "rideMinutesToGoregaon": 21,
+    "verified": false
+  },
+  {
+    "id": "metro-ovaripada-line-7",
+    "name": "Ovaripada (Line 7)",
+    "line": "metro",
+    "order": 30,
+    "rideMinutesToGoregaon": 19,
+    "verified": false
+  },
+  {
+    "id": "metro-rashtriya-udyan-line-7",
+    "name": "Rashtriya Udyan (Line 7)",
+    "line": "metro",
+    "order": 31,
+    "rideMinutesToGoregaon": 17,
+    "verified": false
+  },
+  {
+    "id": "metro-devipada-line-7",
+    "name": "Devipada (Line 7)",
+    "line": "metro",
+    "order": 32,
+    "rideMinutesToGoregaon": 15,
+    "verified": false
+  },
+  {
+    "id": "metro-magathane-line-7",
+    "name": "Magathane (Line 7)",
+    "line": "metro",
+    "order": 33,
+    "rideMinutesToGoregaon": 13,
+    "verified": false
+  },
+  {
+    "id": "metro-poisar-line-7",
+    "name": "Poisar (Line 7)",
+    "line": "metro",
+    "order": 34,
+    "rideMinutesToGoregaon": 10,
+    "verified": false
+  },
+  {
+    "id": "metro-akurli-line-7",
+    "name": "Akurli (Line 7)",
+    "line": "metro",
+    "order": 35,
+    "rideMinutesToGoregaon": 8,
+    "verified": false
+  },
+  {
+    "id": "metro-kurar-line-7",
+    "name": "Kurar (Line 7)",
+    "line": "metro",
+    "order": 36,
+    "rideMinutesToGoregaon": 6,
+    "verified": false
+  },
+  {
+    "id": "metro-dindoshi-line-7",
+    "name": "Dindoshi (Line 7)",
+    "line": "metro",
+    "order": 37,
+    "rideMinutesToGoregaon": 4,
+    "verified": false
+  },
+  {
+    "id": "metro-aarey-line-7",
+    "name": "Aarey (Line 7)",
+    "line": "metro",
+    "order": 38,
+    "rideMinutesToGoregaon": 2,
+    "verified": false
+  },
+  {
+    "id": "metro-goregaon-east-line-7",
+    "name": "Goregaon East (Line 7)",
+    "line": "metro",
+    "order": 39,
+    "rideMinutesToGoregaon": 0,
+    "verified": false
+  },
+  {
+    "id": "metro-jogeshwari-east-line-7",
+    "name": "Jogeshwari East (Line 7)",
+    "line": "metro",
+    "order": 40,
+    "rideMinutesToGoregaon": 2,
+    "verified": false
+  },
+  {
+    "id": "metro-mogra-line-7",
+    "name": "Mogra (Line 7)",
+    "line": "metro",
+    "order": 41,
+    "rideMinutesToGoregaon": 4,
+    "verified": false
+  },
+  {
+    "id": "metro-gundavali-line-7",
+    "name": "Gundavali (Line 7)",
+    "line": "metro",
+    "order": 42,
+    "rideMinutesToGoregaon": 6,
+    "verified": false
+  },
+  {
+    "id": "other-road",
+    "name": "Other / by road (cab, bus, car, bike)",
+    "line": "other",
+    "order": 0,
+    "rideMinutesToGoregaon": 30,
+    "verified": false
+  },
+  {
+    "id": "other-nearby",
+    "name": "I live nearby (walking or short auto ride)",
+    "line": "other",
+    "order": 1,
+    "rideMinutesToGoregaon": 8,
+    "verified": false
+  }
+]

@@ -1,0 +1,54 @@
+.candle-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: var(--sp-2) 0 var(--sp-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: #0b1018;
+}
+
+.cc-grid {
+  stroke: rgb(255 255 255 / 7%);
+  stroke-width: 1;
+}
+
+.cc-candle.is-up {
+  --cc: #3fa796;
+}
+
+.cc-candle.is-down {
+  --cc: #e4572e;
+}
+
+.cc-candle line {
+  stroke: var(--cc);
+  stroke-width: 1.5;
+}
+
+.cc-candle rect {
+  fill: var(--cc);
+}
+
+.cc-candle.is-reveal {
+  opacity: 0.6;
+}
+
+.cc-sma {
+  fill: none;
+  stroke: #efb65d;
+  stroke-width: 2;
+  stroke-linejoin: round;
+  opacity: 0.85;
+}
+
+.cc-highlight {
+  fill: rgb(239 182 93 / 10%);
+  stroke: rgb(239 182 93 / 50%);
+  stroke-dasharray: 5 4;
+}
+
+.cc-divider {
+  stroke: rgb(255 255 255 / 25%);
+  stroke-dasharray: 4 4;
+}

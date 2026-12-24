@@ -1,0 +1,102 @@
+.risk-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  margin-bottom: var(--sp-3);
+}
+
+.risk-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: var(--sp-2) 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: #0b1018;
+}
+
+.risk-zero {
+  stroke: rgb(255 255 255 / 25%);
+  stroke-dasharray: 4 4;
+}
+
+.risk-strike {
+  stroke: rgb(239 182 93 / 35%);
+}
+
+.risk-line {
+  fill: none;
+  stroke: #efb65d;
+  stroke-width: 3;
+  stroke-linejoin: round;
+}
+
+.risk-spot {
+  stroke: rgb(255 255 255 / 30%);
+}
+
+.risk-dot.is-up {
+  fill: #3fa796;
+}
+
+.risk-dot.is-down {
+  fill: #e4572e;
+}
+
+.risk-bar {
+  fill: #4c8bf5;
+}
+
+.risk-slider {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  margin: var(--sp-2) 0;
+}
+
+.risk-slider input {
+  width: 100%;
+}
+
+.risk-holdings {
+  margin: 0 0 var(--sp-2);
+  padding: 0;
+  list-style: none;
+}
+
+.risk-holdings li {
+  display: flex;
+  justify-content: space-between;
+  padding: 2px 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.risk-takeaway {
+  padding: var(--sp-2) var(--sp-3);
+  border-left: 3px solid var(--brand-accent);
+}
+
+@keyframes risk-flicker {
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  45% {
+    opacity: 0.55;
+  }
+
+  55% {
+    opacity: 0.9;
+  }
+}
+
+.risk-shock {
+  animation: risk-flicker calc(1.6s - var(--panic, 0) * 1.2s) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .risk-shock {
+    animation: none;
+  }
+}

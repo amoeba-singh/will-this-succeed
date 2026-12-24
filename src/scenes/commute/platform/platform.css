@@ -1,0 +1,111 @@
+.platform-ui {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--sp-4) var(--sp-5) var(--sp-6);
+  pointer-events: none;
+}
+
+.platform-ui > * {
+  pointer-events: auto;
+}
+
+.platform-back {
+  align-self: flex-start;
+  padding: var(--sp-1) var(--sp-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--text-dim);
+  font-size: var(--fs-sm);
+  cursor: pointer;
+}
+
+.platform-sign {
+  position: absolute;
+  top: var(--sp-4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 16rem;
+  padding: var(--sp-2) var(--sp-5);
+  border: 3px solid #f2f2f2;
+  border-radius: var(--radius-sm);
+  background: #1b4f72;
+  color: #fff;
+  box-shadow: 0 6px 28px rgb(0 0 0 / 45%);
+  pointer-events: none;
+}
+
+.platform-sign-name {
+  font-family: var(--font-serif);
+  font-size: var(--fs-2xl);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.platform-sign-sub {
+  font-size: var(--fs-xs);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.platform-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-3);
+  width: min(38rem, 100%);
+}
+
+.platform-announce {
+  margin: 0;
+  padding: var(--sp-3) var(--sp-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: rgb(9 13 18 / 80%);
+  color: var(--text);
+  font-size: var(--fs-md);
+  line-height: 1.5;
+  text-align: center;
+  backdrop-filter: blur(6px);
+}
+
+.platform-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.platform-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: var(--sp-3) var(--sp-5);
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--brand-accent);
+  color: var(--text-on-accent);
+  font-size: var(--fs-lg);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.platform-cta:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+.platform-skip {
+  padding: var(--sp-2) var(--sp-3);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-pill);
+  background: rgb(9 13 18 / 70%);
+  color: var(--text);
+  font-size: var(--fs-sm);
+  cursor: pointer;
+}

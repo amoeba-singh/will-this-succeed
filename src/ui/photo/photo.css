@@ -1,0 +1,43 @@
+.photo-bar {
+  position: absolute;
+  left: 50%;
+  bottom: var(--sp-4);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-3);
+  max-width: 92vw;
+  padding: var(--sp-2) var(--sp-4);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  background: rgb(9 13 18 / 82%);
+  color: var(--text);
+  transform: translateX(-50%);
+  pointer-events: auto;
+}
+
+.photo-bar button {
+  padding: var(--sp-2) var(--sp-4);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.photo-bar .photo-snap {
+  border: 0;
+  background: var(--brand-accent);
+  color: var(--text-on-accent);
+  font-weight: 700;
+}
+
+.photo-bar p {
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--text-dim);
+  font-size: var(--fs-sm);
+  text-align: center;
+}

@@ -1,0 +1,99 @@
+{
+  "landing": {
+    "eyebrow": "{batch}",
+    "headlines": [
+      "Signal green hai. Chalein?",
+      "9:15 se pehle pahunchna hai, boss.",
+      "Pehle chai, phir charts."
+    ],
+    "sub": "A short Mumbai local, one very tall glass tower, and the batch of 2026 waiting on the roof.",
+    "cta": "Station chuno, boss",
+    "hint": "About 90 seconds to Goregaon. No login, no tutorial. Follow the lights.",
+    "invited": "{name} ne bulaya hai. Chalo!",
+    "footer": "Made by {batch}, a batch memory project"
+  },
+  "picker": {
+    "title": [
+      "Kahaan se pakadni hai local?",
+      "Aap ghar se kahaan se chale?",
+      "Platform number baad mein, pehle station."
+    ],
+    "sub": "Pick the station you actually board from. It decides how long your ride to Goregaon takes.",
+    "searchLabel": "Search your station",
+    "searchPlaceholder": "Type e.g. Borivali, Thane, Vashi…",
+    "noResults": "Koi station nahi mila. Spelling check karo?",
+    "back": "← Back",
+    "lines": {
+      "western": "Western",
+      "central": "Central",
+      "harbour": "Harbour",
+      "metro": "Metro",
+      "other": "Other"
+    },
+    "lineBlurb": {
+      "western": "Churchgate to Dahanu. Goregaon is on your line. Easy mode.",
+      "central": "CSMT to Kasara side. Aap Dadar ya Andheri mein badloge.",
+      "harbour": "Harbour wale, namaste. Andheri ya Jogeshwari tak ka safar.",
+      "metro": "Air-conditioned, punctual, suspiciously calm.",
+      "other": "Off the usual map. Aap rebel ho."
+    },
+    "chosen": "Aapka station",
+    "ride": "About {minutes} min to Goregaon",
+    "rideZero": "You are already in Goregaon. Show-off.",
+    "interchange": "Change at {station}",
+    "approx": "Ride times are approximate.",
+    "confirm": "Yehi mera station hai",
+    "confirmNone": "Pehle station chuno",
+    "welcomeBack": "Last time you boarded at {station}."
+  },
+  "avatar": {
+    "title": [
+      "Ab thoda style dikhao.",
+      "Interview wala look ya Friday wala?",
+      "Apna trader avatar banao."
+    ],
+    "sub": "Quick and fun. Pick a look that feels like you.",
+    "sections": {
+      "body": "Build",
+      "skin": "Skin",
+      "hairStyle": "Hair",
+      "hairColor": "Hair colour",
+      "outfit": "Outfit",
+      "lanyard": "Lanyard",
+      "extras": "Extras"
+    },
+    "body": {
+      "regular": "Regular",
+      "slim": "Slim",
+      "broad": "Broad",
+      "compact": "Compact"
+    },
+    "hair": {
+      "short": "Short",
+      "sidePart": "Side part",
+      "curly": "Curly",
+      "long": "Long",
+      "ponytail": "Ponytail",
+      "bun": "Bun",
+      "buzz": "Buzz cut",
+      "bald": "Bald, proudly"
+    },
+    "outfit": {
+      "shirt": "Formal shirt",
+      "kurta": "Friday kurta",
+      "hoodie": "Hoodie",
+      "saree": "Saree",
+      "blazer": "Blazer"
+    },
+    "accessory": {
+      "backpack": "Backpack",
+      "specs": "Specs",
+      "tie": "Tie",
+      "chai": "Chai cup"
+    },
+    "randomise": "Surprise me",
+    "drag": "Drag to spin",
+    "confirm": "Looks good",
+    "back": "← Stations"
+  }
+}

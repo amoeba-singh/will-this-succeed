@@ -1,0 +1,70 @@
+.debug-panel {
+  position: absolute;
+  right: var(--sp-3);
+  bottom: var(--sp-3);
+  z-index: var(--z-debug);
+  width: 17rem;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  background: var(--surface-strong);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+}
+
+.debug-toggle {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: var(--sp-2) var(--sp-3);
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.debug-fps {
+  color: var(--glass);
+}
+
+.debug-body {
+  display: grid;
+  gap: var(--sp-3);
+  padding: 0 var(--sp-3) var(--sp-3);
+}
+
+.debug-label {
+  margin-bottom: var(--sp-1);
+  color: var(--text-dim);
+}
+
+.debug-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-1);
+}
+
+.debug-row button {
+  padding: 2px var(--sp-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--night-800);
+  cursor: pointer;
+}
+
+.debug-row button.is-active {
+  border-color: var(--marigold);
+  color: var(--marigold);
+}
+
+.debug-row button.is-stub {
+  opacity: 0.5;
+}
+
+.debug-row button:disabled {
+  cursor: wait;
+}
+
+.debug-panel input[type='range'] {
+  width: 100%;
+  accent-color: var(--marigold);
+}

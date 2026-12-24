@@ -1,0 +1,52 @@
+.interact-prompt {
+  position: absolute;
+  left: 50%;
+  bottom: 14%;
+  z-index: var(--z-hud);
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: var(--sp-2) var(--sp-4);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-pill);
+  background: rgb(9 13 18 / 85%);
+  color: var(--text);
+  transform: translateX(-50%);
+  pointer-events: none;
+  backdrop-filter: blur(6px);
+  animation: interact-in var(--dur-fast) var(--ease-out) both;
+}
+
+.interact-prompt kbd {
+  display: grid;
+  place-items: center;
+  width: 1.7rem;
+  height: 1.7rem;
+  border-radius: var(--radius-sm);
+  background: var(--brand-accent);
+  color: var(--text-on-accent);
+  font-weight: 700;
+}
+
+.interact-verb {
+  color: var(--brand-accent);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+@keyframes interact-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 6px);
+  }
+}
+
+/* On touch the chip is a button: tap it (or the Use button) instead of pressing E. */
+.interact-prompt.is-touch {
+  pointer-events: auto;
+  bottom: 9.5rem;
+  min-height: 2.75rem;
+  border-color: var(--brand-accent);
+  cursor: pointer;
+}

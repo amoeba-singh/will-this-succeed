@@ -1,0 +1,12 @@
+{
+  "festival": {
+    "name": "Festival evening",
+    "start": "Festival evening has begun. Lanterns are lit in the district!",
+    "end": "The lanterns are going out. See you next festival."
+  },
+  "monsoon": {
+    "name": "Monsoon shower",
+    "start": "Monsoon shower! Umbrellas out, puddles ahead.",
+    "end": "The rain is easing off. Chai time is over, bhutta time begins."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "hud": {
+    "walkTip": "WASD / ARROWS TO WALK · SHIFT TO RUN · DRAG TO LOOK · E TO INTERACT · H FOR HELP",
+    "passport": "Passport",
+    "stamps": "{n}/{total}",
+    "clock": "{time}",
+    "here": {
+      "landing": "",
+      "stationPicker": "",
+      "avatar": "",
+      "platform": "",
+      "train": "",
+      "district": "Goregaon",
+      "tower": "Glass tower",
+      "roof": "Roof"
+    },
+    "help": "Help",
+    "photo": "Photo"
+  },
+  "scene": {
+    "placeholderTitle": "Yeh scene abhi ban raha hai",
+    "placeholderBody": "“{scene}” has no module yet. Add src/scenes/{scene}/index.ts to build it.",
+    "errorTitle": "Kuch gadbad ho gayi",
+    "errorBody": "This scene hit a problem. Pick another scene or reload the page.",
+    "retry": "Try again"
+  },
+  "activity": {
+    "exit": "Bahar niklo",
+    "missing": "This activity is not available yet.",
+    "close": "Close"
+  },
+  "minimap": {
+    "label": "Map",
+    "show": "Map",
+    "hide": "Hide map"
+  },
+  "photo": {
+    "snap": "Take photo",
+    "exit": "Back to the world",
+    "frame": "Add caption strip",
+    "hint": "Walk and look around to frame your shot. Esc exits.",
+    "caption": "{project} · {place} · {time}",
+    "saved": "Photo saved to your downloads.",
+    "failed": "Could not save the photo here.",
+    "snapPass": "Download pass",
+    "copyPass": "Copy image",
+    "copied": "Pass copied. Paste it into WhatsApp or Instagram.",
+    "copyFailed": "Copying is not supported here. Use Download pass instead.",
+    "passSaved": "Pass saved to your downloads. Share it with the batch!",
+    "pass": {
+      "title": "COMMUTER PASS",
+      "from": "Boarding from {station}",
+      "fromNone": "Boarding from somewhere in Mumbai",
+      "line": "{line} line",
+      "lineNone": "All lines",
+      "stamps": "{n}/{total} Stamps",
+      "statLabel": "Run highlight",
+      "footer": "Valid for one fun ride",
+      "stat": {
+        "fno": "Survived F&O with {pnl}",
+        "fat": "Fat Finger score: {score} out of {max}. Zero extra zeros.",
+        "quiz": "Quiz score: {score} out of {max}. Chai earned.",
+        "eggs": "Found {n} hidden easter eggs. Nothing escapes this commuter.",
+        "none": [
+          "Still on the platform, zero losses so far.",
+          "Haven't traded a rupee. Safest portfolio in Goregaon.",
+          "Ride booked. Chai pending."
+        ]
+      }
+    }
+  },
+  "mobile": {
+    "title": "Best on a laptop",
+    "body": "Phones work: use the stick on the left to walk and turn, and the Use button on the right to talk or tap things. It looks and feels best on a laptop with a keyboard, so try both if you can.",
+    "continue": "Got it, let me in"
+  },
+  "about": {
+    "title": "About",
+    "body": "A batch memory project, made for fun. Prices, tickers, charts, companies and people in the market floors are invented or simulated. Nothing here is investment advice, and no real brands or real trades are involved.",
+    "privacy": "Your progress is saved only on this device. Names and photos of batchmates appear only where they said yes."
+  },
+  "sr": {
+    "arrived": "Now at {place}",
+    "world": "Interactive 3D world. Use the keyboard to walk and press E to interact."
+  },
+  "touch": {
+    "stick": "Move: push up to walk, sideways to turn",
+    "interact": "Use",
+    "run": "Run"
+  }
+}

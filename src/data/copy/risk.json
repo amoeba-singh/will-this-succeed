@@ -1,0 +1,84 @@
+{
+  "title": "Risk Lab",
+  "sim": "SIMULATION · invented numbers · learning only",
+  "intro": {
+    "title": "Welcome to the Risk Lab",
+    "sub": "Teen chhote experiments: payoff, shock aur diversification. Har ek ke end mein ek line ka takeaway.",
+    "rules": [
+      "Play with each experiment, then press Lock it in to read the takeaway.",
+      "Lock in all three and the Risk Lab stamp is yours."
+    ],
+    "start": "Lab coat pehno",
+    "leave": "Bahar niklo"
+  },
+  "tabs": {
+    "payoff": "1 · Payoff terrain",
+    "shock": "2 · Shock slider",
+    "tank": "3 · Diversification tank"
+  },
+  "done": "Done",
+  "lock": "Lock it in",
+  "takeawayLabel": "Takeaway",
+  "payoff": {
+    "title": "Payoff terrain",
+    "sub": "Pick a position and slide the price at expiry. Strike 1000, premium 20 per unit.",
+    "positions": {
+      "stock": "Own the stock",
+      "call": "Long call",
+      "put": "Long put",
+      "straddle": "Straddle (call + put)"
+    },
+    "spot": "Price at expiry: {spot}",
+    "pnl": "Profit or loss: {pnl}",
+    "worst": "Worst case in this range: {loss}",
+    "shapes": {
+      "stock": "A straight ramp. Up is up, down is down.",
+      "call": "A slide: flat loss on the left, open-ended gain on the right.",
+      "put": "A cliff edge mirrored: profit grows as price falls.",
+      "straddle": "A valley: you need a big move, either way."
+    },
+    "takeaway": {
+      "stock": "Owning the stock has no floor except zero. Options trade a capped loss for a price.",
+      "call": "A long call can only lose its premium, but it needs the price to move up past the breakeven.",
+      "put": "A long put pays when things fall, and your loss is still capped at the premium.",
+      "straddle": "A straddle pays for movement, not direction. Sideways markets are its enemy."
+    },
+    "takeawayAll": "Know the shape of your payoff before you take the trade."
+  },
+  "shock": {
+    "title": "Shock slider",
+    "sub": "Drag the market from -20% to +20% and watch a five-stock portfolio of {value} react.",
+    "slider": "Market move: {shock}",
+    "value": "Portfolio: {value} ({change})",
+    "holdings": {
+      "banks": "Banks (beta 1.2)",
+      "tech": "Tech (beta 0.9)",
+      "chai": "Chai Co (beta 0.6)",
+      "gold": "Gold (beta -0.2)",
+      "realty": "Realty (beta 1.6)"
+    },
+    "lights": "The lab lights flicker as panic rises.",
+    "takeaway": "Beta tells you who falls hardest. A little gold moved against the market and softened the fall.",
+    "takeawayAll": "Know your portfolio's beta before the market tests it."
+  },
+  "tank": {
+    "title": "Diversification tank",
+    "sub": "Each bar is how many random portfolios ended in that return band, over one simulated year.",
+    "slider": "Stocks in portfolio: {n}",
+    "sigma": "Typical swing (1 sd): {sigma}",
+    "floor": "Floor you cannot diversify away: {floor}",
+    "axis": "Yearly return, from -100% to +100%",
+    "takeaway": "More stocks narrows the spread fast at first, then it stalls. The market part of risk stays.",
+    "takeawayAll": "Diversification shrinks your own-stock risk, not the market's."
+  },
+  "complete": {
+    "stamp": "Risk Lab stamp added to your passport.",
+    "line": "All three experiments done.",
+    "close": "Back to the floor"
+  },
+  "floor": {
+    "verb": "EXPERIMENT",
+    "label": "Risk Lab",
+    "console": "Risk console"
+  }
+}

@@ -1,0 +1,74 @@
+.minimap,
+.minimap-fold {
+  position: absolute;
+  left: var(--sp-4);
+  bottom: var(--sp-4);
+  pointer-events: auto;
+}
+
+.minimap {
+  padding: var(--sp-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: rgb(9 13 18 / 78%);
+  backdrop-filter: blur(6px);
+}
+
+.minimap svg {
+  display: block;
+  border-radius: 6px;
+}
+
+.minimap-floor {
+  fill: #1a2230;
+}
+
+.minimap-wall {
+  fill: #4b5568;
+}
+
+.minimap-poi {
+  fill: #7dd3fc;
+  stroke: #0b1020;
+  stroke-width: 1;
+}
+
+.minimap-poi.is-door {
+  fill: #efb65d;
+}
+
+.minimap-poi.is-activity {
+  fill: #86efac;
+}
+
+.minimap-poi.is-npc {
+  fill: #f9a8d4;
+}
+
+.minimap-me {
+  fill: #fff;
+  stroke: #efb65d;
+  stroke-width: 1.5;
+}
+
+.minimap-close,
+.minimap-fold {
+  margin-top: var(--sp-1);
+  padding: var(--sp-1) var(--sp-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--text-dim);
+  font: inherit;
+  font-size: var(--fs-xs);
+  cursor: pointer;
+}
+
+.minimap-fold {
+  margin: 0;
+}
+
+.minimap kbd,
+.minimap-fold kbd {
+  margin-left: var(--sp-1);
+}

@@ -1,0 +1,49 @@
+{
+  "platform": {
+    "sign": "{station}",
+    "signSub": "Platform {n}  ·  Goregaon side",
+    "announcements": [
+      "Dhyan dijiye. Goregaon jaane wali local kuch hi der mein aa rahi hai. 'Kuch hi der' ek flexible unit hai.",
+      "Yatri kripya peeli line ke peeche rahein. Peeli line koi suggestion nahi hai.",
+      "Aaj ka thought: jo train chhoot gayi, wo hamesha sabse khaali thi.",
+      "Coffee ya chai? Platform pe dono milte hain. Decision fatigue free.",
+      "Reminder: market 9:15 par khulta hai. Aapka Excel nahi."
+    ],
+    "waiting": "Train aa rahi hai…",
+    "arrived": "Train aa gayi. Doors khul gaye.",
+    "board": "Train mein chadho",
+    "skip": "Skip commute",
+    "back": "← Avatar"
+  },
+  "ride": {
+    "captions": [
+      "Window seat mil gayi? Aaj lottery lagi.",
+      "Ek aunty ne poocha 'utarna hai?'. Maine bola nahi. Ab utarna padega.",
+      "Koi bol raha tha stand-up 5 minute ka hoga.",
+      "Bag aage rakho, sapne peeche.",
+      "Excel mein formula toot gaya? Local mein sab chalta hai.",
+      "Market 9:15 pe khulta hai. Mera alarm 9:14 pe.",
+      "Bhai, ye wala Goregaon jaa raha hai na? Sab ek hi sawaal poochte hain.",
+      "Kisi ne phone pe 'bas 5 min mein pahunch raha hoon' kaha. Wo Dadar mein hai.",
+      "Aaj chai pehle, charts baad mein. Rule hai.",
+      "Pole pakdo. Zindagi mein stop-loss yahi hai.",
+      "Ek uncle ne poora akhbaar fold karke padh liya. Respect.",
+      "Gate pe khade log: 'Andar jagah hai'. Andar: 'Nahi hai'."
+    ],
+    "roadCaptions": [
+      "Traffic mein bhi charts dekhne ka time milta hai.",
+      "Driver bhaiya ne shortcut liya. Maps ne naya route dhoondha. Dono khush.",
+      "Signal red hai. Dil mein bhi."
+    ],
+    "next": "Next: {station}",
+    "at": "Abhi: {station}",
+    "change": "{station} pe line badlo. Chalo, dusri local pakdo.",
+    "changeBanner": "Line change · {station}",
+    "arriving": "Goregaon aa gaya",
+    "gap": "Mind the gap, boss. Doors khul rahe hain…",
+    "compressed": "About {minutes} min of real commute, squeezed into {seconds} s.",
+    "roadCompressed": "A road trip squeezed into {seconds} s.",
+    "skip": "Skip ride",
+    "stopsLeft": "{n} stops left"
+  }
+}

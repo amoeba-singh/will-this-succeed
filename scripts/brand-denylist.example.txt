@@ -1,0 +1,6 @@
+# Copy this file to scripts/brand-denylist.txt (that file is gitignored, keep it local).
+# One word or phrase per line, case-insensitive. Add the real company, campus and product names
+# that must NEVER appear in this repository. `npm run check:brand` fails if any are found.
+#
+# example-company
+# example campus name

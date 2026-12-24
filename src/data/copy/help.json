@@ -1,0 +1,41 @@
+{
+  "button": "Help",
+  "title": "Kaise khelna hai",
+  "controls": {
+    "title": "Controls",
+    "rows": [
+      "W / Up, S / Down | Walk forward and back",
+      "A / Left, D / Right | Turn. The camera follows, no mouse needed",
+      "Shift | Run",
+      "Drag with the mouse | Quick look around (the camera swings back by itself)",
+      "E | Talk, ride, open, read",
+      "P | Passport",
+      "M | Fold the map",
+      "H | This help",
+      "O | Photo mode",
+      "Esc | Close whatever is open"
+    ]
+  },
+  "tips": {
+    "title": "Tips",
+    "rows": [
+      "Eight of the ten floors give a stamp. Collect them all to unlock the terrace. The two cafeterias are for chai, food and a breather.",
+      "Walk up to anything glowing and press E.",
+      "Day turns to night on its own. The roof looks best after dark.",
+      "Everything here is made up. Prices, tickers and brands are all simulated."
+    ]
+  },
+  "settings": {
+    "title": "Settings",
+    "quality": "Graphics quality",
+    "qualityHint": "Lower it if the page feels slow.",
+    "low": "Low",
+    "med": "Medium",
+    "high": "High",
+    "reset": "Reset my progress",
+    "resetHint": "Clears your avatar, stamps, wallet, notes and saved choices on this device.",
+    "resetConfirm": "Really reset? Press again to confirm.",
+    "done": "Close",
+    "rain": "Mumbai rain outdoors and on the roof"
+  }
+}

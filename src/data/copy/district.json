@@ -1,0 +1,65 @@
+{
+  "door": {
+    "verb": "ENTER",
+    "label": "Glass tower"
+  },
+  "hint": {
+    "controls": "WASD or arrows to move. Shift to run. Drag to look around.",
+    "follow": "Follow the lights. The tall glass tower is straight ahead.",
+    "tower": "Tower: {metres} m",
+    "arrived": "Darwaza yahin hai. Press E."
+  },
+  "signs": {
+    "station": "Goregaon",
+    "rickshaw": "AUTO STAND",
+    "chai": "CHAI",
+    "vada": "VADA PAV"
+  },
+  "eggs": {
+    "sculpture": [
+      "Bull aur bear ka statue. Dono ek doosre ko ghoor rahe hain. Bilkul quarter-end ki meeting jaisa.",
+      "Plaque padho: 'Donated by a very optimistic investor.'",
+      "Bull ne aankhein band ki hain. Bear ne bhi. Dono ko pata hai aaj kya hone wala hai."
+    ],
+    "benchLeft": [
+      "Bench pe kisi ne pen se likha hai: 'Stop-loss mera dost nahi'.",
+      "Bench ke neeche ek purani chart ka print-out. Kuch trend toh tha.",
+      "Yahan baithke koi roz 3:25 pe market band hone ka intezaar karta hai. Shayad woh tum ho."
+    ],
+    "benchRight": [
+      "Bench garam hai. Kisi ne abhi abhi uth ke 'long position' chhodi hai.",
+      "Ek kabootar tumhe ghoor raha hai. Usko lagta hai tumhare paas daana hai.",
+      "Is bench pe teen log 'quick chat' ke liye baithe the. Chaar ghante ho gaye."
+    ],
+    "planter": [
+      "Gamle mein ek plastic ka paudha. Iska return 0% hai par risk bhi 0%.",
+      "Kisi ne paudhe ke neeche ek chhota sticker chipka diya: 'Buy the dip.' Dip mein mitti hai.",
+      "Paudha mara nahi, bas long-term investment hai."
+    ],
+    "lamp": [
+      "Lamp post pe poster: 'Kho gaya: ek calculator. Inaam: ek chai.'",
+      "Lamp thodi jhuk gayi hai. Shayad woh bhi kal ka result dekh ke sunn ho gayi.",
+      "Poster: 'Free Excel classes. Pehle class mein sab bhoolna padega.'"
+    ],
+    "skywalk": [
+      "Skywalk ke neeche hawa mein chai ki khushboo. Station ke paas ka sabse sasta luxury.",
+      "Yahan se train ki awaaz aati hai. Har train kehti hai: 'Aaj bhi late.'",
+      "Ek aunty ne yahan se Ganesh ji ko namaste kiya. Ek analyst ne yahan se phone par 'target' bola. Dono ko kuch mila."
+    ],
+    "found": "Mili: {n}/{total} chhoti cheezein",
+    "verb": "LOOK",
+    "label": "Something here"
+  },
+  "ads": [
+    "DIL SE DIVERSIFY",
+    "CHAI PEEYO, CHART DEKHO",
+    "ZERO BROKERAGE, FULL EMOTION",
+    "VADA PAV AB DOUBLE CHUTNEY",
+    "STOP LOSS, NOT STOP LIVING",
+    "BUY THE DIP, SELL THE SAMOSA"
+  ],
+  "board": {
+    "normal": "GOREGAON · Next train in 3 min (approximately)",
+    "rain": "INDEFINITELY DELAYED · Please carry chai"
+  }
+}

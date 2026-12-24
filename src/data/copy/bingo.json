@@ -1,0 +1,57 @@
+{
+  "title": "Batch bingo",
+  "sub": "12 chhoti cheezein: 6 district mein, 6 tower mein. Kone kone mein dekho.",
+  "progress": "{n}/12 mile",
+  "row": "Row complete! Ek aur row ho gayi.",
+  "all": "Bingo! Saare 12 mil gaye. Terrace pe trophy tumhari raah dekh rahi hai.",
+  "locked": "Mila nahi abhi",
+  "verb": "LOOK",
+  "label": "Something here",
+  "items": {
+    "sculpture": "Bull aur bear",
+    "benchLeft": "Left bench",
+    "benchRight": "Right bench",
+    "planter": "Plastic paudha",
+    "lamp": "Lamp poster",
+    "skywalk": "Skywalk ke neeche",
+    "lobby": "Lobby ka kona",
+    "brunch": "Brunch Court",
+    "thali": "Thali Terrace",
+    "trading": "Trading floor",
+    "chai": "Chai Lounge",
+    "roof": "Terrace"
+  },
+  "floor": {
+    "lobby": [
+      "Reception ke paas ek visiting card: 'Kal ka kaam aaj nahi, parso bhi nahi.'",
+      "Lobby ke plant ke neeche ek purana ID card. Photo mein koi bahut serious dikh raha hai."
+    ],
+    "brunch": [
+      "Table ke neeche ek chhupa hua sachet: 'Extra chutney, emergency use only.'",
+      "Kisi ne counter pe sticky note chhod diya: 'Idli ka NAV: hamesha 4 ki plate.'"
+    ],
+    "thali": [
+      "Ek khali katori mein sticker: 'Meetha last mein, lekin pehle bhi chalega.'",
+      "Table ke neeche ek rubber band aur ek rasid: 'Roti x 11. Mera record.'"
+    ],
+    "trading": [
+      "Monitor ke peeche ek yellow sticky: 'Stop-loss yahin likh ke bhool gaya.'",
+      "Ek mug pe likha hai: 'Best trader of the month. (Self-awarded)'"
+    ],
+    "chai": [
+      "Cushion ke neeche ek chhota diary: 'Aaj bhi chai pe decision liya.'",
+      "Lounge ke kone mein kisi ne ek fortune cookie chhod di: 'Aap kal bhi yahin baithoge.'"
+    ],
+    "roof": [
+      "Planter ke peeche ek purana time capsule ka drawing: 'Hum yahin the.'",
+      "Terrace ke kone mein chalk se likha hai: 'TAP 32 was here.'"
+    ]
+  },
+  "trophy": {
+    "name": "Explorer's trophy",
+    "verb": "INSPECT",
+    "locked": "Pedestal pe likha hai: 'Pehle saari 12 chhoti cheezein dhoondho.' ({n}/12)",
+    "claim": "Trophy mil gayi! Tum sach mein har kone mein ghoome.",
+    "again": "Trophy chamak rahi hai. Tum champion ho."
+  }
+}

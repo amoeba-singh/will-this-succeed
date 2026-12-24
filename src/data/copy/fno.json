@@ -1,0 +1,104 @@
+{
+  "title": "Mock F&O Desk",
+  "sim": "SIMULATION · virtual money · not advice",
+  "intro": {
+    "title": "Mock F&O Desk",
+    "sub": "Ek chhota, simulated options game. Paisa virtual hai, lesson asli hai.",
+    "rules": [
+      "Pick Call (bet on up) or Put (bet on down), a strike, an expiry and lots.",
+      "Each press of Next candle moves the market one day. Premium decays every day.",
+      "Exit whenever you like, or hold till expiry. Max loss is the premium you paid.",
+      "Finish one round and the Trading Floor stamp is yours."
+    ],
+    "start": "Desk pe baithte hain",
+    "leave": "Bahar niklo"
+  },
+  "wallet": "Wallet {amount}",
+  "setup": {
+    "title": "Set up your trade",
+    "spot": "Index SIMX at {spot}",
+    "side": "Direction",
+    "strike": "Strike",
+    "expiry": "Expiry",
+    "lots": "Lots",
+    "call": "Call · bet on up",
+    "put": "Put · bet on down",
+    "atm": "At the money",
+    "itm": "In the money",
+    "otm": "Out of the money",
+    "strikeLine": "{strike} · premium {premium}",
+    "expiryOption": "{n} candles",
+    "lotsOption": "{n} lot(s) of {size}",
+    "cost": "You pay {cost} (brokerage {fee} included).",
+    "tooPoor": "Wallet mein itna nahi hai. Kam lots lo.",
+    "open": "Buy and open trade",
+    "leave": "Bahar niklo",
+    "hint": "ITM costs more but moves with the market. OTM is cheap but needs a big move."
+  },
+  "live": {
+    "title": "Trade is live",
+    "position": "{lots} lot {side} at strike {strike}",
+    "spot": "Spot {spot}",
+    "premium": "Premium {premium} (bought at {entry})",
+    "pnl": "P&L {pnl}",
+    "days": "{n} day(s) to expiry",
+    "next": "Next candle",
+    "nextLast": "Play to expiry",
+    "exit": "Exit now",
+    "decay": "Premium decays every day. Sitting still costs money."
+  },
+  "result": {
+    "title": "Round over",
+    "closedExit": "You exited at premium {premium}.",
+    "closedExpiry": "Expired. Final premium {premium}.",
+    "pnl": "P&L {pnl}",
+    "decay": "Time decay took about {amount} of this trade.",
+    "takeawayLabel": "Takeaway",
+    "stamp": "Trading Floor stamp added to your passport.",
+    "again": "Another round",
+    "close": "Back to the floor",
+    "refill": "Wallet khaali. Papa ne {amount} aur bhej diye (virtual, of course).",
+    "disclaimer": "Educational simulation. Seeded random prices, no live data, no advice."
+  },
+  "takeaway": {
+    "bigWin": [
+      "Leverage dono taraf kaatta hai. Aaj tarazu aapke taraf jhuka.",
+      "Premium doguna hua. Real market mein itna sharif nahi hota."
+    ],
+    "win": [
+      "Chhota sa profit. Exit lagana bhi ek skill hai.",
+      "Jeet gaye, par brokerage ko mat bhoolna."
+    ],
+    "rightButDecay": [
+      "Direction sahi thi, par time decay ne munafa kha liya. Timing bhi utni hi zaroori hai.",
+      "Market aapke taraf gaya, par theta ne haath maar liya."
+    ],
+    "lossDirection": [
+      "Premium gaya, par lesson baaki hai. Direction galat ho to option ka loss tez hota hai.",
+      "Galat taraf ka bet. Lekin loss premium tak hi seemit tha."
+    ],
+    "expiredWorthless": [
+      "Option expire ho gaya bekaar. Premium gaya, par lesson baaki hai.",
+      "OTM option ko bahut bada move chahiye. Wo mila nahi."
+    ],
+    "smallLoss": [
+      "Thoda loss. Time decay roz chupke se kaat-ta hai.",
+      "Chhota loss, bada lesson: sideways market options ka dushman hai."
+    ]
+  },
+  "board": {
+    "title": "Batch board (local, for fun)",
+    "optIn": "Show my nickname on the board",
+    "nickname": "Nickname",
+    "you": "You",
+    "empty": "Pehle ek round khelo.",
+    "note": "Only on this device. Nothing is uploaded."
+  },
+  "floor": {
+    "verb": "TRADE",
+    "label": "Mock F&O Desk",
+    "bell": "RING",
+    "bellLabel": "Closing bell",
+    "bellToast": "DING DING! Bell baj gayi. Market band, chai shuru."
+  }
+}

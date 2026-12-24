@@ -1,0 +1,29 @@
+{
+  "title": "Passport",
+  "sub": "Collect a stamp on each of the eight learning floors. Stamps are saved on this device.",
+  "close": "Close",
+  "stamped": "Stamped",
+  "pending": "Not yet",
+  "progress": "{n} of {total} stamps",
+  "complete": "All stamps collected. Roof pe jao, ek surprise intezaar kar raha hai.",
+  "incomplete": "Collect all stamps to unlock something hidden on the roof.",
+  "toast": {
+    "new": [
+      "New stamp: {name}. Passport thoda bhaari hua.",
+      "Stamp mila: {name}. Bureaucracy bhi mazedaar ho sakti hai.",
+      "{name} done. Passport mein jagah bachi hai?"
+    ],
+    "all": "All stamps! Roof ka rasta khul gaya."
+  },
+  "hint": "Press P for the passport",
+  "quests": "Quests",
+  "noQuests": "Koi quest nahi. NPCs se baat karo.",
+  "collectibles": "Collectibles",
+  "noCollectibles": "Abhi khali. Quest poore karo.",
+  "bingo": "Batch bingo",
+  "state": {
+    "new": "Naya",
+    "active": "Chal raha",
+    "done": "Poora"
+  }
+}

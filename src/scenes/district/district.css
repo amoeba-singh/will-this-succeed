@@ -1,0 +1,50 @@
+.district-ui {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.district-goal {
+  position: absolute;
+  top: 4.5rem;
+  left: 50%;
+  margin: 0;
+  padding: var(--sp-1) var(--sp-4);
+  transform: translateX(-50%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: rgb(9 13 18 / 72%);
+  color: var(--brand-accent);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.district-controls {
+  position: absolute;
+  bottom: 5.5rem;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-1);
+  margin: 0;
+  padding: var(--sp-3) var(--sp-4);
+  transform: translateX(-50%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: rgb(9 13 18 / 78%);
+  color: var(--text);
+  font-size: var(--fs-sm);
+  text-align: center;
+  animation: district-fade 14s both;
+}
+
+@keyframes district-fade {
+  0%,
+  85% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}

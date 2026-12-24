@@ -1,0 +1,35 @@
+.mobile-notice {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  display: grid;
+  place-items: center;
+  padding: var(--sp-4);
+  background: rgb(5 8 12 / 88%);
+}
+
+.mobile-card {
+  max-width: 24rem;
+  padding: var(--sp-5);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  background: #1a1612;
+  color: var(--text);
+  text-align: center;
+}
+
+.mobile-card h2 {
+  margin: 0 0 var(--sp-3);
+  color: var(--brand-accent);
+  font-family: var(--font-serif);
+}
+
+.mobile-card button {
+  padding: var(--sp-2) var(--sp-5);
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--brand-accent);
+  color: var(--text-on-accent);
+  font-weight: 700;
+  cursor: pointer;
+}
