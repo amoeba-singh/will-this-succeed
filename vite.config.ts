@@ -3,6 +3,8 @@ import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vitest/config';
 
 export default defineConfig({
+  // Relative asset paths: works at the site root (Vercel) and under a sub-path (GitHub Pages).
+  base: './',
   plugins: [react()],
   resolve: {
     alias: {
